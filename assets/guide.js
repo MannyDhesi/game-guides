@@ -54,9 +54,12 @@
     var btn = document.querySelector(".pad-toggle");
     if (!btn) return;
     var body = document.body;
+    // data-alt names the second labelling (default "PlayStation"); retro
+    // guides set it to the original console, e.g. data-alt="GameCube".
+    var alt = btn.getAttribute("data-alt") || "PlayStation";
     function label() {
       var ps = body.classList.contains("pad-ps");
-      btn.textContent = ps ? "Prompts: PlayStation" : "Prompts: Xbox";
+      btn.textContent = ps ? "Prompts: " + alt : "Prompts: Xbox";
       btn.setAttribute("aria-pressed", ps ? "false" : "true");
     }
     btn.addEventListener("click", function () {
