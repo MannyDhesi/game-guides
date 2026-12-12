@@ -115,19 +115,22 @@
   Platform icon: #i-pad (home console), #i-disc (disc-era retro), #i-hand (handheld), #i-pc
   Points icon:   #i-trophy (PlayStation trophies), #i-medal (Xbox / Steam / RetroAchievements)
   Hardcore pill: RetroAchievements Hardcore guides only, otherwise delete it.
-  Hero / logo:   hotlinked SteamGridDB images. Delete the <img> if none exists;
-                 the gradient and the text title take over.
+  Hero / logo:   hotlinked SteamGridDB *thumbnail* URLs (hero_thumb/…jpg, logo_thumb/…png,
+                 about 100-150 KB each, not the multi-MB originals). Keep onerror="this.remove()"
+                 on every image so a dead link falls back cleanly. Delete the <img> if none
+                 exists; the gradient and the text title take over. Check the centre of
+                 the hero: tiles crop it to roughly 3:2, so the logo shouldn't sit on a face.
 
   <li data-title="Grand Theft Auto VI" data-updated="2026-12-12" data-groups="playstation">
     <a class="tile" href="grand-theft-auto-vi/" style="--brand:var(--b-playstation);--tile-a:#7a2f6b;--tile-b:#1b2a4a">
-      <img class="hero" src="HERO_URL" alt="" loading="lazy" decoding="async">
+      <img class="hero" src="HERO_URL" alt="" loading="lazy" decoding="async" onerror="this.remove()">
       <span class="shade"></span>
       <div class="top">
         <span class="pill"><svg class="ico"><use href="#i-pad"/></svg>PS5</span>
         <span class="updated">Updated 12 Dec 2026</span>
       </div>
       <div class="mid">
-        <img class="logo" src="LOGO_URL" alt="" loading="lazy" decoding="async">
+        <img class="logo" src="LOGO_URL" alt="" loading="lazy" decoding="async" onerror="this.remove()">
         <h2 class="title">Grand Theft Auto VI</h2>
       </div>
       <div class="stats">
@@ -149,12 +152,14 @@
   <ul class="grid" id="grid">
     <li data-title="Grand Theft Auto VI" data-updated="2026-12-11" data-groups="playstation">
       <a class="tile" href="grand-theft-auto-vi/" style="--brand:var(--b-playstation);--tile-a:#6b2150;--tile-b:#120b1f">
+        <img class="hero" src="https://cdn2.steamgriddb.com/hero_thumb/14e9516686e544244653c40c95ebac82.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">
         <span class="shade"></span>
         <div class="top">
           <span class="pill"><svg class="ico"><use href="#i-pad"/></svg>PS5</span>
           <span class="updated">Updated 11 Dec 2026</span>
         </div>
         <div class="mid">
+          <img class="logo" src="https://cdn2.steamgriddb.com/logo_thumb/87dda7c05df2a2973a727719a46b246a.png" alt="" loading="lazy" decoding="async" onerror="this.remove()">
           <h2 class="title">Grand Theft Auto VI</h2>
         </div>
         <div class="stats">
@@ -166,12 +171,14 @@
     </li>
     <li data-title="Need for Speed: Underground 2" data-updated="2026-12-11" data-groups="playstation retro">
       <a class="tile" href="need-for-speed-underground-2/" style="--brand:var(--b-playstation);--tile-a:#145c35;--tile-b:#0b0716">
+        <img class="hero" src="https://cdn2.steamgriddb.com/hero_thumb/59bc1c3aaa3f0adf4262bfcbbe68a036.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">
         <span class="shade"></span>
         <div class="top">
           <span style="display:flex;gap:6px;flex-wrap:wrap"><span class="pill"><svg class="ico"><use href="#i-disc"/></svg>PS2</span><span class="pill hc"><svg class="ico"><use href="#i-flame"/></svg>Hardcore</span></span>
           <span class="updated">Updated 11 Dec 2026</span>
         </div>
         <div class="mid">
+          <img class="logo" src="https://cdn2.steamgriddb.com/logo_thumb/85690ad1281685df422c14bf19bab45a.png" alt="" loading="lazy" decoding="async" onerror="this.remove()">
           <h2 class="title">Need for Speed: Underground 2</h2>
         </div>
         <div class="stats">
@@ -183,12 +190,14 @@
     </li>
     <li data-title="Pokémon Colosseum" data-updated="2026-12-11" data-groups="retro">
       <a class="tile" href="pokemon-colosseum/" style="--brand:var(--b-nintendo);--tile-a:#7a5a22;--tile-b:#1b1420">
+        <img class="hero" src="https://cdn2.steamgriddb.com/hero_thumb/191b624691ab236e4958bcac976a1de6.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">
         <span class="shade"></span>
         <div class="top">
           <span style="display:flex;gap:6px;flex-wrap:wrap"><span class="pill"><svg class="ico"><use href="#i-disc"/></svg>GameCube</span><span class="pill hc"><svg class="ico"><use href="#i-flame"/></svg>Hardcore</span></span>
           <span class="updated">Updated 11 Dec 2026</span>
         </div>
         <div class="mid">
+          <img class="logo" src="https://cdn2.steamgriddb.com/logo_thumb/9a46603d7ffa97770dce23bc6966b31f.png" alt="" loading="lazy" decoding="async" onerror="this.remove()">
           <h2 class="title">Pokémon Colosseum</h2>
         </div>
         <div class="stats">
@@ -200,12 +209,14 @@
     </li>
     <li data-title="The Simpsons: Hit &amp; Run" data-updated="2026-12-11" data-groups="playstation retro">
       <a class="tile" href="the-simpsons-hit-run/" style="--brand:var(--b-playstation);--tile-a:#0057b8;--tile-b:#1d3557">
+        <img class="hero" src="https://cdn2.steamgriddb.com/hero_thumb/612d7110a8692c53ea67885fe768556e.jpg" alt="" loading="lazy" decoding="async" onerror="this.remove()">
         <span class="shade"></span>
         <div class="top">
           <span style="display:flex;gap:6px;flex-wrap:wrap"><span class="pill"><svg class="ico"><use href="#i-disc"/></svg>PS2</span><span class="pill hc"><svg class="ico"><use href="#i-flame"/></svg>Hardcore</span></span>
           <span class="updated">Updated 11 Dec 2026</span>
         </div>
         <div class="mid">
+          <img class="logo" src="https://cdn2.steamgriddb.com/logo_thumb/14c0491f103ab436df4db61a97f227f2.png" alt="" loading="lazy" decoding="async" onerror="this.remove()">
           <h2 class="title">The Simpsons: Hit &amp; Run</h2>
         </div>
         <div class="stats">
@@ -254,11 +265,6 @@
     if(b.hasAttribute('data-filter')){ filter=b.getAttribute('data-filter'); press('[data-filter]','data-filter',filter); }
     else { sort=b.getAttribute('data-sort'); press('[data-sort]','data-sort',sort); }
     apply();
-  });
-  // Missing hero or logo: drop the broken image so the fallback shows
-  [].forEach.call(grid.querySelectorAll('img'),function(img){
-    if(img.complete && img.naturalWidth===0 && img.getAttribute('src')) img.remove();
-    else img.addEventListener('error',function(){ img.remove(); });
   });
   apply();
 })();
