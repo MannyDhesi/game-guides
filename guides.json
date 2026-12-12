@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "grand-theft-auto-vi",
+    "igdb": null,
+    "name": "Grand Theft Auto VI",
+    "platforms": [
+      "ps5"
+    ],
+    "path": "grand-theft-auto-vi/",
+    "kind": "trophies",
+    "updated": "2026-12-12"
+  },
+  {
+    "slug": "need-for-speed-underground-2",
+    "igdb": null,
+    "name": "Need for Speed: Underground 2",
+    "platforms": [
+      "ps2"
+    ],
+    "path": "need-for-speed-underground-2/",
+    "kind": "retroachievements",
+    "updated": "2026-12-12"
+  },
+  {
+    "slug": "pokemon-colosseum",
+    "igdb": null,
+    "name": "Pokémon Colosseum",
+    "platforms": [
+      "gc"
+    ],
+    "path": "pokemon-colosseum/",
+    "kind": "retroachievements",
+    "updated": "2026-12-12"
+  },
+  {
+    "slug": "the-simpsons-hit-run",
+    "igdb": null,
+    "name": "The Simpsons: Hit & Run",
+    "platforms": [
+      "ps2"
+    ],
+    "path": "the-simpsons-hit-run/",
+    "kind": "retroachievements",
+    "updated": "2026-12-12"
+  }
+]

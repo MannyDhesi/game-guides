@@ -28,7 +28,7 @@ body{background:
 .pad-toggle{border:2px solid var(--line);font-weight:700}
 .page > h1{font-family:var(--font-head);font-weight:400;color:#ffd90f;letter-spacing:.02em;
   -webkit-text-stroke:2px var(--line);paint-order:stroke fill;text-shadow:3px 3px 0 var(--line);font-size:clamp(1.9rem,7vw,2.8rem)}
-.page > h1 .sub{display:block;font-family:var(--font-body);font-weight:800;font-size:.95rem;color:var(--line);-webkit-text-stroke:0;text-shadow:none;letter-spacing:0;margin-top:4px}
+.page > h1 .sub{display:block;font-family:var(--font-body);font-weight:800;font-size:1rem;color:var(--line);-webkit-text-stroke:0;text-shadow:none;letter-spacing:0;margin-top:4px}
 h2{font-family:var(--font-head);font-weight:400;color:var(--line);letter-spacing:.03em;font-size:1.45rem}
 h3{color:var(--accent)}
 .lede{color:var(--text);font-weight:600}
@@ -37,13 +37,13 @@ h3{color:var(--accent)}
 .box.ach{background:#fff6c2;border-color:#b58100;box-shadow:3px 3px 0 #b58100}
 .box.later{background:#eef6ff;border-style:dashed}
 .box.ach h4,.box.later h4{margin:0 0 4px}
-.box.ach .desc{color:var(--muted);font-size:.85rem;margin:0 0 6px}
-.ra{display:inline-block;font-size:.62rem;font-weight:800;letter-spacing:.06em;background:var(--line);color:#ffd90f;border-radius:6px;padding:1px 5px;vertical-align:2px}
-.pts{display:inline-block;font-size:.72rem;font-weight:800;background:#ffd90f;color:var(--line);border:1.5px solid var(--line);border-radius:999px;padding:0 7px;vertical-align:1px;white-space:nowrap}
+.box.ach .desc{color:var(--muted);font-size:1rem;margin:0 0 6px}
+.ra{display:inline-block;font-size:1rem;font-weight:800;letter-spacing:.06em;background:var(--line);color:#ffd90f;border-radius:6px;padding:1px 5px;vertical-align:2px}
+.pts{display:inline-block;font-size:1rem;font-weight:800;background:#ffd90f;color:var(--line);border:1.5px solid var(--line);border-radius:999px;padding:0 7px;vertical-align:1px;white-space:nowrap}
 .tag{border-width:1.5px;color:var(--line);border-color:var(--line);background:#fff}
 .tag.card{background:#ffe066}.tag.wasp{background:#ffd1dc}.tag.gag{background:#c9f2c7}.tag.shop{background:#e2e2ff}.tag.car{background:#ffd8a8}
 .tag.unc{border-style:dashed;color:var(--muted)}
-.entry.wasp::before,.entry.card::before,.entry.gag::before,.entry.shop::before,.entry.car::before{font-size:.7rem}
+.entry.wasp::before,.entry.card::before,.entry.gag::before,.entry.shop::before,.entry.car::before{font-size:1rem}
 .cards b{font-family:var(--font-head);font-weight:400;letter-spacing:.03em;font-size:1.1rem;color:var(--line)}
 .g-tabs{background:#ffd90f;border-top:3px solid var(--line)}
 .g-tabs a{color:var(--line);font-weight:700}
@@ -141,32 +141,32 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <h2 id="l1-missions">Missions</h2>
 <p class="small muted">Gold boxes are RetroAchievements tied to that mission. Do them on the first run if you can; failing one costs nothing, because every mission except the tutorial can be replayed from Mission Select.</p>
 <ol class="entries">
-<li class="entry" id="l1-m0"><h4>Tutorial: The Cola Caper</h4>
+<li class="entry" id="l1-m0" data-cat="story"><h4>Tutorial: The Cola Caper</h4>
 <p>Talk to Marge, drive to the Kwik-E-Mart, talk to Apu and pick up the ice cream and cola. No time limit.</p>
 <p class="small"><span class="ra">RA</span> <b>The Cola Caper</b> <span class="pts">2 pts</span> unlocks here.</p>
 </li>
-<li class="entry" id="l1-m1"><h4>S-M-R-T</h4>
+<li class="entry" id="l1-m1" data-cat="story"><h4>S-M-R-T</h4>
 <p>Get Lisa's science project from Marge, then beat Principal Skinner's sedan to the school. Shortcut: turn right just before the Kwik-E-Mart and drive up the fire truck's ladder to jump the Krusty Burger. Ramming Skinner from behind also spins him out.</p>
 </li>
-<li class="entry" id="l1-m2"><h4>Petty Theft Homer</h4>
+<li class="entry" id="l1-m2" data-cat="story"><h4>Petty Theft Homer</h4>
 <p>Talk to Marge, then Flanders, and collect his six stolen things: the tuxedo by the Evergreen Terrace sign, the lawn mower at the cemetery's side entrance, the cooler from Barney at the gas station, the lawn chair at the cemetery entrance, the family portrait near the Simpsons' house, and Rod's inhaler on top of the Duff Truck (double jump, or use the platform button at the Kwik-E-Mart). Take them back to Flanders.</p>
 </li>
-<li class="entry" id="l1-m3"><h4>Office Spaced</h4>
+<li class="entry" id="l1-m3" data-cat="story"><h4>Office Spaced</h4>
 <p class="obj">Needs the Plow King (150 coins from Barney)</p>
 <p>Talk to Marge, then Lenny at the Krusty Burger by the gas station. Buy the Plow King from Barney across the road. Find Smithers near the Kwik-E-Mart and wreck his car before he reaches the power plant. Head-on hits do the most damage; pinning him against a tree or house also works.</p>
 </li>
-<li class="entry" id="l1-m4"><h4>Blind Big Brother</h4>
+<li class="entry" id="l1-m4" data-cat="story"><h4>Blind Big Brother</h4>
 <p class="obj">On foot</p>
 <p>Drive to the power plant (a phone booth saves driving the slow Plow King), go into Homer's workstation and smash nine power couplings. Start with the one just outside the workstation. Full route on the <a href="#puzzles">puzzles page</a>.</p>
 </li>
-<li class="entry" id="l1-m5"><h4>Flowers By Irene</h4>
+<li class="entry" id="l1-m5" data-cat="story"><h4>Flowers By Irene</h4>
 <p>Sit on the couch in the Simpsons' house to trigger a cutscene, then chase the black van in a car. Don't chase it on foot. Stay inside the range bar; the van cuts through the trailer park and the barn.</p>
 </li>
-<li class="entry" id="l1-m6"><h4>Bonestorm Storm</h4>
+<li class="entry" id="l1-m6" data-cat="story"><h4>Bonestorm Storm</h4>
 <p class="obj">Marge drives the Canyonero</p>
 <p>Meet Marge at the supermarket, then bump the Bonestorm delivery truck until it drops ten games. Light knocks are enough. Head home when you have them.</p>
 </li>
-<li class="entry" id="l1-m7"><h4>The Fat and Furious</h4>
+<li class="entry" id="l1-m7" data-cat="story"><h4>The Fat and Furious</h4>
 <p>Race Smithers from the power plant to the Burns mansion. Three jumps make it easy: over the tyre fire, over the Krusty Burger using the fire truck's ladder, and over the gas station near the mansion.</p>
 <div class="box ach" id="ach-bf"><h4><span class="ra">RA</span> 1970 Blue Flame <span class="pts">5 pts</span></h4><p class="desc">Finish The Fat and the Furious using only the Speed Rocket.</p><p>Fetch the <b>Speed Rocket</b> first. It's parked outside the Mansion of Solid Gold in the rich district and can't be called from a phone booth, so drive it to the power plant yourself. Start the race in it and don't leave it. <b>Hardcore:</b> save from the pause menu before you start. If it goes wrong, use Restart Mission from the pause menu, which puts you back in the car you started with.</p></div>
 <p class="small"><span class="ra">RA</span> <b>Homer&#x27;s Day</b> <span class="pts">10 pts</span> unlocks here.</p>
@@ -178,61 +178,61 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <p class="small muted">Free roam, area by area, so you can clear each part of the map in one visit. 7 cards, 20 wasps and 15 gags. Wasp numbers follow the source list, not the order you pass them. You can do this between any two missions; the collectibles don't depend on story progress.</p>
 <p class="small"><span class="tag gag">Gags</span> Sources disagree: StrategyWiki lists 11, while both Wikisimpsons and the Hit &amp; Run wiki list these 15. Trust the game's own Level Progress screen.</p>
 <h3 id="l1-a1">Evergreen Terrace</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>In the park next to the Simpsons' house.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>In the garden of the blue house beside the Simpsons' house.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>Flanders' back garden.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>Wiggum's back garden.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Home Made Football</h4><p>Above Bart's bedroom window, on the garden side of the Simpsons' house. Jump onto it.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Insanity Pepper</h4><p>In the Wiggums' garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Playground swings</h4><p>The swings in the playground by the Simpsons' house.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> TV</h4><p>The TV inside the Simpsons' house.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Back-garden swings</h4><p>The swing set in the Simpsons' back garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Barbecue grill</h4><p>Simpsons' back garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Talking tiki</h4><p>The tiki statue in the Simpsons' back garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Bomb shelter door</h4><p>Flanders' back garden.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>In the park next to the Simpsons' house.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>In the garden of the blue house beside the Simpsons' house.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>Flanders' back garden.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>Wiggum's back garden.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Home Made Football</h4><p>Above Bart's bedroom window, on the garden side of the Simpsons' house. Jump onto it.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Insanity Pepper</h4><p>In the Wiggums' garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Playground swings</h4><p>The swings in the playground by the Simpsons' house.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> TV</h4><p>The TV inside the Simpsons' house.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Back-garden swings</h4><p>The swing set in the Simpsons' back garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Barbecue grill</h4><p>Simpsons' back garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Talking tiki</h4><p>The tiki statue in the Simpsons' back garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Bomb shelter door</h4><p>Flanders' back garden.</p></li>
 </ol>
 <h3 id="l1-a2">Kwik-E-Mart, gas station and Lard Lad</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>On the Kwik-E-Mart roof.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>On the gas station roof next to the Kwik-E-Mart.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>At the feet of the Lard Lad Donuts statue.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Crab Juice</h4><p>On the Kwik-E-Mart roof. Jump up via the windmill.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Frostillicus</h4><p>In the Kwik-E-Mart freezer.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Silent alarm</h4><p>Behind Apu's counter.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> ATM</h4><p>Inside the Kwik-E-Mart.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Larry the Looter arcade</h4><p>Inside the Kwik-E-Mart.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Squishee machine</h4><p>Inside the Kwik-E-Mart.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Clothing counter inside the Kwik-E-Mart.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>On the Kwik-E-Mart roof.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>On the gas station roof next to the Kwik-E-Mart.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>At the feet of the Lard Lad Donuts statue.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Crab Juice</h4><p>On the Kwik-E-Mart roof. Jump up via the windmill.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Frostillicus</h4><p>In the Kwik-E-Mart freezer.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Silent alarm</h4><p>Behind Apu's counter.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> ATM</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Larry the Looter arcade</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Squishee machine</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Clothing counter inside the Kwik-E-Mart.</p></li>
 </ol>
 <h3 id="l1-a3">Springfield Elementary</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>On top of the wrecked school bus in the playground.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>By the school's back door.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>On the first section of the school roof.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>On the second section of the school roof.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Fire extinguisher</h4><p>Inside the school.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Fire alarm</h4><p>Inside the school.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Clothing counter inside the school.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>On top of the wrecked school bus in the playground.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>By the school's back door.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>On the first section of the school roof.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>On the second section of the school roof.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Fire extinguisher</h4><p>Inside the school.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Fire alarm</h4><p>Inside the school.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Clothing counter inside the school.</p></li>
 </ol>
 <h3 id="l1-a4">Rich district and the Stonecutters</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>On the tower beside the bridge between the school and the rich district.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>In front of the Mansion of Solid Gold.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>At the entrance to the Stonecutters' hall.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>Above the Stonecutters' table.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Spinemelter 2000</h4><p>On a street behind a wall near the Stonecutters, behind the garage of the blue house by the roundabout near Burns' mansion.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Parchment</h4><p>Inside the Stonecutters' tunnel.</p></li>
-<li class="entry car" data-kind="car"><h4><span class="tag car">Hidden car</span> Speed Rocket</h4><p>Parked outside the Mansion of Solid Gold. Needed for 1970 Blue Flame in mission 7.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>On the tower beside the bridge between the school and the rich district.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>In front of the Mansion of Solid Gold.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>At the entrance to the Stonecutters' hall.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>Above the Stonecutters' table.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Spinemelter 2000</h4><p>On a street behind a wall near the Stonecutters, behind the garage of the blue house by the roundabout near Burns' mansion.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Parchment</h4><p>Inside the Stonecutters' tunnel.</p></li>
+<li class="entry car" data-kind="car" data-cat="collect car"><h4><span class="tag car">Hidden car</span> Speed Rocket</h4><p>Parked outside the Mansion of Solid Gold. Needed for 1970 Blue Flame in mission 7.</p></li>
 </ol>
 <h3 id="l1-a5">Farm, trailer park and the yellow bridge</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>On a haystack in the field next to the tomacco barn.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On top of one of the vans in the trailer park.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>Hovering over the edge of another trailer park van.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>On the bridge framework.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>Also on the bridge framework.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Mr. Sparkle Box</h4><p>On top of a trailer in the trailer park.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>On a haystack in the field next to the tomacco barn.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On top of one of the vans in the trailer park.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>Hovering over the edge of another trailer park van.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>On the bridge framework.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>Also on the bridge framework.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Mr. Sparkle Box</h4><p>On top of a trailer in the trailer park.</p></li>
 </ol>
 <h3 id="l1-a6">Power plant</h3><ol class="entries">
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Inanimate Carbon Rod</h4><p>On a high platform inside the plant, beyond a fan.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Radioactive gas tank</h4><p>In the power plant car park.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Workstation lever</h4><p>Homer's safety inspector desk inside the plant.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Inanimate Carbon Rod</h4><p>On a high platform inside the plant, beyond a fan.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Radioactive gas tank</h4><p>In the power plant car park.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Workstation lever</h4><p>Homer's safety inspector desk inside the plant.</p></li>
 </ol>
 <h2 id="l1-races">Races and bonus mission</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Race</th><th>Host</th><th>Where</th><th>Notes</th></tr></thead><tbody>
@@ -285,26 +285,26 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <h2 id="l2-missions">Missions</h2>
 <p class="small muted">Gold boxes are RetroAchievements tied to that mission. Do them on the first run if you can; failing one costs nothing, because every mission except the tutorial can be replayed from Mission Select.</p>
 <ol class="entries">
-<li class="entry" id="l2-m1"><h4>Detention Deficit Disorder</h4>
+<li class="entry" id="l2-m1" data-cat="story"><h4>Detention Deficit Disorder</h4>
 <p>Talk to Milhouse, then reach the Try-N-Save while Skinner chases you. Lose him with the train-track shortcut past the gazebo, which comes out by the DMV.</p>
 </li>
-<li class="entry" id="l2-m2"><h4>Weapons of Mass Delinquency</h4>
+<li class="entry" id="l2-m2" data-cat="story"><h4>Weapons of Mass Delinquency</h4>
 <p>Start at Herman's Military Antiques. Collect fireworks from Otto at Moe's, from the man inside Moe's, from Snake at the Courthouse and from Ralph at the police station. Then lose Chief Wiggum on the motorway; the stairs ramp or the left side of the Sit 'n' Rotate help you break away.</p>
 </li>
-<li class="entry" id="l2-m3"><h4>Vox Nerduli</h4>
+<li class="entry" id="l2-m3" data-cat="story"><h4>Vox Nerduli</h4>
 <p>Race Comic Book Guy to the Java Server. Use the shortcut behind the Krusty Burger near the Googolplex, and knock him off his line. The park shortcut is slower.</p>
 </li>
-<li class="entry" id="l2-m4"><h4>Bart &#x27;n&#x27; Frink</h4>
+<li class="entry" id="l2-m4" data-cat="story"><h4>Bart &#x27;n&#x27; Frink</h4>
 <p>Follow the slow camera van to Herman's to get the radio from Snake, then race Snake from the motorway to the fire truck ramp. A fast car helps.</p>
 </li>
-<li class="entry" id="l2-m5"><h4>Better Than Beef</h4>
+<li class="entry" id="l2-m5" data-cat="story"><h4>Better Than Beef</h4>
 <p>Get Cletus a load of roadkill on a timed route (watch for the moving train) to earn the satellite dish. Apu then chases you: lose him through the park and go back to the Krusty Burger.</p>
 </li>
-<li class="entry" id="l2-m6"><h4>Monkey See Monkey D&#x27;oh</h4>
+<li class="entry" id="l2-m6" data-cat="story"><h4>Monkey See Monkey D&#x27;oh</h4>
 <p class="obj">Needs Mr. Plow (200 coins from Homer)</p>
 <p>Get the blender from Dr. Nick. Buy Mr. Plow from Homer in the hospital car park, then round up 30 escaped monkeys in four minutes. Some need you on foot.</p>
 </li>
-<li class="entry" id="l2-m7"><h4>Cell-Outs</h4>
+<li class="entry" id="l2-m7" data-cat="story"><h4>Cell-Outs</h4>
 <p>Wreck four cars of mobile-phone users before the clock runs out. Each one you destroy adds time. Hitting the last three head-on, coming the other way, is quickest.</p>
 <div class="box ach" id="ach-mono"><h4><span class="ra">RA</span> Marge vs. the Monorail <span class="pts">10 pts</span></h4><p class="desc">Finish Cell-Outs using only the Monorail Car.</p><p>Use only the <b>Monorail Car</b>. It's the front carriage of the broken monorail, near Springfield Central station by the Itchy &amp; Scratchy balloons, and it can't be phoned for. Players call this one tedious rather than hard. Cut the targets off and ram them head-on, and grab a wrench when you see black smoke. The timer goes back up to 2:30 after each kill and the cars follow fixed routes, so there's no need to rush. <b>Hardcore:</b> save before you start.</p></div>
 <p class="small"><span class="ra">RA</span> <b>Bart Goes Downtown</b> <span class="pts">10 pts</span> unlocks here.</p>
@@ -314,59 +314,59 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <p class="small muted">Free roam, area by area, so you can clear each part of the map in one visit. 7 cards, 20 wasps and 11 gags. Wasp numbers follow the source list, not the order you pass them. You can do this between any two missions; the collectibles don't depend on story progress.</p>
 <p class="small"><span class="tag gag">Gags</span> Two sources list the same 11.</p>
 <h3 id="l2-a1">Town Square, Courthouse, Museum and Hospital</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>On the Courthouse steps.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Inside a gazebo.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>On the Natural History Museum steps.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>In front of Springfield General Hospital.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>On the roof of a small building near the hospital.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>On the Town Hall front steps.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>On the Town Hall back steps.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> AM Radio Toy</h4><p>On a small rooftop near the hospital, by the fountain. Jump onto the fan, then onto the roof.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Jebediah head</h4><p>On top of the Jebediah Springfield statue.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Catapult</h4><p>In Town Square.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>On the Courthouse steps.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Inside a gazebo.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>On the Natural History Museum steps.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>In front of Springfield General Hospital.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>On the roof of a small building near the hospital.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>On the Town Hall front steps.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>On the Town Hall back steps.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> AM Radio Toy</h4><p>On a small rooftop near the hospital, by the fountain. Jump onto the fan, then onto the roof.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Jebediah head</h4><p>On top of the Jebediah Springfield statue.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Catapult</h4><p>In Town Square.</p></li>
 </ol>
 <h3 id="l2-a2">Krusty Burger, police station and the monorail</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>Behind the downtown Krusty Burger.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>Next to the stairs up to the wrecked monorail.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>On the raised pavement beside the wrecked monorail.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Dumpster</h4><p>Behind the Krusty Burger near the police station.</p></li>
-<li class="entry car" data-kind="car"><h4><span class="tag car">Hidden car</span> Monorail Car</h4><p>Front carriage of the broken monorail. Needed for Cell-Outs.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>Behind the downtown Krusty Burger.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>Next to the stairs up to the wrecked monorail.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>On the raised pavement beside the wrecked monorail.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Dumpster</h4><p>Behind the Krusty Burger near the police station.</p></li>
+<li class="entry car" data-kind="car" data-cat="collect car"><h4><span class="tag car">Hidden car</span> Monorail Car</h4><p>Front carriage of the broken monorail. Needed for Cell-Outs.</p></li>
 </ol>
 <h3 id="l2-a3">Train station and yard</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>On the train station roof by the railway.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>Next to the stairs down into the trainyard.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>Riding on the moving wagon.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>On a wagon past the water tank.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>In the trainyard car park.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Mr. Honeybunny</h4><p>On top of a train carriage.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>On the train station roof by the railway.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>Next to the stairs down into the trainyard.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>Riding on the moving wagon.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>On a wagon past the water tank.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>In the trainyard car park.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Mr. Honeybunny</h4><p>On top of a train carriage.</p></li>
 </ol>
 <h3 id="l2-a4">Car wash and construction site</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>At the car wash exit.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Big Butt Skinner</h4><p>On a table under the car wash roof, by the construction site. Jumping onto the roof from the fire truck is easiest.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Cement mixer</h4><p>Fat Tony's cement truck near the construction site.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>At the car wash exit.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Big Butt Skinner</h4><p>On a table under the car wash roof, by the construction site. Jumping onto the roof from the fire truck is easiest.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Cement mixer</h4><p>Fat Tony's cement truck near the construction site.</p></li>
 </ol>
 <h3 id="l2-a5">Moe&#x27;s and the Social Club</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On the Legitimate Businessman's Social Club roof.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>Same roof, near a corner.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>On King Toot's Music Store roof, next to Moe's.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>On the roof of a Lard Lad Donuts shop.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Bonestorm Game</h4><p>On the Social Club roof. Climb the fire escape.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Milk tank</h4><p>On the roof near Moe's (fire escape). Rats pour out.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Pickled egg jar</h4><p>Inside Moe's.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Slot machine</h4><p>Inside Moe's.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Love Tester</h4><p>Inside Moe's.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Flaming drinks</h4><p>Inside Moe's.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Clothing counter inside Moe's.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On the Legitimate Businessman's Social Club roof.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>Same roof, near a corner.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>On King Toot's Music Store roof, next to Moe's.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>On the roof of a Lard Lad Donuts shop.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Bonestorm Game</h4><p>On the Social Club roof. Climb the fire escape.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Milk tank</h4><p>On the roof near Moe's (fire escape). Rats pour out.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Pickled egg jar</h4><p>Inside Moe's.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Slot machine</h4><p>Inside Moe's.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Love Tester</h4><p>Inside Moe's.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Flaming drinks</h4><p>Inside Moe's.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Clothing counter inside Moe's.</p></li>
 </ol>
 <h3 id="l2-a6">DMV, Try-N-Save and Herman&#x27;s</h3><ol class="entries">
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> DMV camera</h4><p>Inside the DMV. The flash catches Hans Moleman.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Coin-op car ride</h4><p>In the Try-N-Save car park.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Missile</h4><p>Behind Herman's Military Antiques.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Clothing counter inside the DMV.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> DMV camera</h4><p>Inside the DMV. The flash catches Hans Moleman.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Coin-op car ride</h4><p>In the Try-N-Save car park.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Missile</h4><p>Behind Herman's Military Antiques.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Clothing counter inside the DMV.</p></li>
 </ol>
 <h3 id="l2-a7">Stadium and the back alleys</h3><ol class="entries">
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Pregnancy Test</h4><p>On the fountain outside the stadium.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Driver&#x27;s License</h4><p>Down an alley downtown.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Pregnancy Test</h4><p>On the fountain outside the stadium.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Driver&#x27;s License</h4><p>Down an alley downtown.</p></li>
 </ol>
 <h2 id="l2-races">Races and bonus mission</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Race</th><th>Host</th><th>Where</th><th>Notes</th></tr></thead><tbody>
@@ -420,31 +420,31 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <h2 id="l3-missions">Missions</h2>
 <p class="small muted">Gold boxes are RetroAchievements tied to that mission. Do them on the first run if you can; failing one costs nothing, because every mission except the tutorial can be replayed from Mission Select.</p>
 <ol class="entries">
-<li class="entry" id="l3-m1"><h4>Nerd Race Queen</h4>
+<li class="entry" id="l3-m1" data-cat="story"><h4>Nerd Race Queen</h4>
 <p class="obj">Comic Book Guy&#x27;s car</p>
 <p>Race to the Itchy &amp; Scratchy store and grab the comic before the other nerd, then take it back to the Android's Dungeon.</p>
 </li>
-<li class="entry" id="l3-m2"><h4>Clueless</h4>
+<li class="entry" id="l3-m2" data-cat="story"><h4>Clueless</h4>
 <p>Check three places for Bart before time runs out (Wall E. Weasel's, Planet Hype and the Springfield sign) while dodging Milhouse.</p>
 <div class="box ach" id="ach-simp"><h4><span class="ra">RA</span> The Simp <span class="pts">2 pts</span></h4><p class="desc">Push Milhouse off the cliff at the end of Clueless.</p><p>When the mission ends, Milhouse is standing near the cliff edge. Shove him over by running into him or nudging him off with your car; some players pushed him into the waterfall. Players disagree about whether it has to happen before you talk to him, so try it straight away. Take bends carefully on the way: a sharp turn can tip him over early.</p></div>
 </li>
-<li class="entry" id="l3-m3"><h4>Bonfire of the Manatees</h4>
+<li class="entry" id="l3-m3" data-cat="story"><h4>Bonfire of the Manatees</h4>
 <p class="obj">Apu&#x27;s car</p>
 <p>Ram Cletus's pickup until the roadkill falls out and collect it, then talk to Frink at the Observatory.</p>
 </li>
-<li class="entry" id="l3-m4"><h4>Operation Hellfish</h4>
+<li class="entry" id="l3-m4" data-cat="story"><h4>Operation Hellfish</h4>
 <p class="obj">School Bus (300 coins from Otto)</p>
 <p>Buy the bus from Otto at Kamp Krusty. Find Bart's red cap, which fell from a black sedan, then wreck that sedan and two more at the Aztec Theater and the Squidport.</p>
 </li>
-<li class="entry" id="l3-m5"><h4>Slithery Sleuthing</h4>
+<li class="entry" id="l3-m5" data-cat="story"><h4>Slithery Sleuthing</h4>
 <p class="obj">Cool outfit and Chief Wiggum&#x27;s car</p>
 <p>Put on the Cool outfit, then chase Snake in Wiggum's police car and pick up everything he drops.</p>
 </li>
-<li class="entry" id="l3-m6"><h4>Fishy Deals</h4>
+<li class="entry" id="l3-m6" data-cat="story"><h4>Fishy Deals</h4>
 <p>Rescue Captain McCallister's fish by setting them free in the sea instead of delivering them.</p>
 <div class="box ach" id="ach-fire"><h4><span class="ra">RA</span> Fire Truck Challenge <span class="pts">25 pts</span></h4><p class="desc">Finish Fishy Deals using only the Fire Truck.</p><p>Use only the <b>Fire Truck</b> from Level 2, called from a phone booth. It's the hardest achievement in the set. Brake as little as you can and carry speed through the corners, and turn on the bumper camera with <span class="btn"><span class="kx">View</span><span class="kp">Select</span></span>. Commenters mention skips (a trick at the lighthouse, and parking the truck ahead of the first fish before restarting) and link video guides on the <a href="https://retroachievements.org/achievement/229716" rel="noopener">achievement page &#8599;</a>. <b>Hardcore:</b> save before every attempt. If it's going badly, skip it and come back through Mission Select.</p></div>
 </li>
-<li class="entry" id="l3-m7"><h4>The Old Pirate and the Sea</h4>
+<li class="entry" id="l3-m7" data-cat="story"><h4>The Old Pirate and the Sea</h4>
 <p>Wreck the limo, then drive onto the C-Spanker to find Bart.</p>
 <div class="box ach" id="ach-knight"><h4><span class="ra">RA</span> Knightboat: The Crime Solving Boat <span class="pts">5 pts</span></h4><p class="desc">Finish The Old Pirate and the Sea using only the Knight Boat.</p><p>Use only the <b>Knight Boat</b>, hidden in a shipping container on the C-Spanker. It can't be phoned for, so drive it to the mission start. Pick up wrenches as you go, because the boat nearly blows up while you're wrecking the limo. A trick from the comments: at the bend in front of the Itchy &amp; Scratchy store, keep the limo on your left and push it off the edge onto the beach ramp. It gets stuck and destroys itself. <b>Hardcore:</b> save first.</p></div>
 <p class="small"><span class="ra">RA</span> <b>Harbour Hustle</b> <span class="pts">10 pts</span> unlocks here.</p>
@@ -454,61 +454,61 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <p class="small muted">Free roam, area by area, so you can clear each part of the map in one visit. 7 cards, 20 wasps and 11 gags. Wasp numbers follow the source list, not the order you pass them. You can do this between any two missions; the collectibles don't depend on story progress.</p>
 <p class="small"><span class="tag gag">Gags</span> Two sources list the same 11.</p>
 <h3 id="l3-a1">Android&#x27;s Dungeon and the Krusty Burger strip</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>On the Android's Dungeon roof.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Angel Skeleton</h4><p>On the Android's Dungeon roof. Go round the back of the shop and climb the pipe.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Robot with a knife</h4><p>Inside the Android's Dungeon.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Radioactive Man cut-out</h4><p>Inside the Android's Dungeon.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Yellow dumpster</h4><p>Across the street from the Krusty Burger.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Ball drop</h4><p>At Wall E. Weasel's.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Android's Dungeon.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>On the Android's Dungeon roof.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Angel Skeleton</h4><p>On the Android's Dungeon roof. Go round the back of the shop and climb the pipe.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Robot with a knife</h4><p>Inside the Android's Dungeon.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Radioactive Man cut-out</h4><p>Inside the Android's Dungeon.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Yellow dumpster</h4><p>Across the street from the Krusty Burger.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Ball drop</h4><p>At Wall E. Weasel's.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Android's Dungeon.</p></li>
 </ol>
 <h3 id="l3-a2">Kamp Krusty</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Down the well.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>In the camp.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>In the camp.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Flag</h4><p>Kamp Krusty.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Boar&#x27;s head</h4><p>Kamp Krusty.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Down the well.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>In the camp.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>In the camp.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Flag</h4><p>Kamp Krusty.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Boar&#x27;s head</h4><p>Kamp Krusty.</p></li>
 </ol>
 <h3 id="l3-a3">Ye Olde Off-Ramp Inn and the Observatory</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>On the Off-Ramp Inn steps, on the way up to the Observatory.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>Behind the Observatory.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Alarm</h4><p>Inside the Observatory.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Perpetual motion machine</h4><p>On the Observatory desk.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Telescope</h4><p>Inside the Observatory.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Monkey in the matter transporter</h4><p>Inside the Observatory.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Observatory.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>On the Off-Ramp Inn steps, on the way up to the Observatory.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>Behind the Observatory.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Alarm</h4><p>Inside the Observatory.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Perpetual motion machine</h4><p>On the Observatory desk.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Telescope</h4><p>Inside the Observatory.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Monkey in the matter transporter</h4><p>Inside the Observatory.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Observatory.</p></li>
 </ol>
 <h3 id="l3-a4">The dam</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>Hop along the platforms to the door in the dam.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>Go through that door.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Evil Braces</h4><p>At the dam.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Soy Pop</h4><p>On the side of the broken bridge near the dam.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>Hop along the platforms to the door in the dam.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>Go through that door.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Evil Braces</h4><p>At the dam.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Soy Pop</h4><p>On the side of the broken bridge near the dam.</p></li>
 </ol>
 <h3 id="l3-a5">Beach, lighthouse, Planet Hype and the Bowlarama</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>On the beach, under the wooden bridge.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>Near the lighthouse.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>On the Planet Hype roof.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>On the Bowlarama roof.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Lisa Lionheart</h4><p>At the top of the lighthouse. Take the lift up.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Bart&#x27;s Soul</h4><p>On the Bowlarama roof, by the third beam near the pin sign. Double-jump from the curved end of the beam.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>On the beach, under the wooden bridge.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>Near the lighthouse.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>On the Planet Hype roof.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>On the Bowlarama roof.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Lisa Lionheart</h4><p>At the top of the lighthouse. Take the lift up.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Bart&#x27;s Soul</h4><p>On the Bowlarama roof, by the third beam near the pin sign. Double-jump from the curved end of the beam.</p></li>
 </ol>
 <h3 id="l3-a6">Krustylu Studios</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>Inside the studios.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>Inside the studios.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Lisa&#x27;s Machine</h4><p>Behind the studios. Follow the coin trail on the Krusty show set.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>Inside the studios.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>Inside the studios.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Lisa&#x27;s Machine</h4><p>Behind the studios. Follow the coin trail on the Krusty show set.</p></li>
 </ol>
 <h3 id="l3-a7">The C-Spanker and the docks</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>On the C-Spanker.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>On the C-Spanker.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On the C-Spanker.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Lisa&#x27;s Valentine</h4><p>On the C-Spanker.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Crane</h4><p>On top of the ship.</p></li>
-<li class="entry car" data-kind="car"><h4><span class="tag car">Hidden car</span> Knight Boat</h4><p>In a shipping container on the C-Spanker. Needed in mission 7.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>On the C-Spanker.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>On the C-Spanker.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On the C-Spanker.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Lisa&#x27;s Valentine</h4><p>On the C-Spanker.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Crane</h4><p>On top of the ship.</p></li>
+<li class="entry car" data-kind="car" data-cat="collect car"><h4><span class="tag car">Hidden car</span> Knight Boat</h4><p>In a shipping container on the C-Spanker. Needed in mission 7.</p></li>
 </ol>
 <h3 id="l3-a8">Duff Brewery</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>Behind the glass. Smash the billboard glass by the blimp.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>Near the blimp.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>Near the blimp.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>Behind the glass. Smash the billboard glass by the blimp.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>Near the blimp.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>Near the blimp.</p></li>
 </ol>
 <h2 id="l3-races">Races and bonus mission</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Race</th><th>Host</th><th>Where</th><th>Notes</th></tr></thead><tbody>
@@ -560,29 +560,29 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <h2 id="l4-missions">Missions</h2>
 <p class="small muted">Gold boxes are RetroAchievements tied to that mission. Do them on the first run if you can; failing one costs nothing, because every mission except the tutorial can be replayed from Mission Select.</p>
 <ol class="entries">
-<li class="entry" id="l4-m1"><h4>For A Few Donuts More</h4>
+<li class="entry" id="l4-m1" data-cat="story"><h4>For A Few Donuts More</h4>
 <p>Follow Chief Wiggum to Lard Lad Donuts, then ram the Donut Truck and collect the donuts it drops.</p>
 <div class="box ach" id="ach-donut"><h4><span class="ra">RA</span> Donut Challenge <span class="pts">10 pts</span></h4><p class="desc">Finish For A Few Donuts More using only the Donut Truck.</p><p>Use only the <b>Donut Truck</b> from Level 3. Ram the other donut truck from the side, or stay bumper to bumper and reverse into it so it drops donuts; the further you push it off course, the better. If it heads into the Stonecutters' tunnel, players say there's no time to get back, so restart. One player got the AI truck stuck on a sign and the achievement didn't register, so they had to do it again. <b>Hardcore:</b> save first.</p></div>
 </li>
-<li class="entry" id="l4-m2"><h4>Redneck Roundup</h4>
+<li class="entry" id="l4-m2" data-cat="story"><h4>Redneck Roundup</h4>
 <p>Drive to Cletus's place, collect everything that falls off his truck as he flees, then talk to him.</p>
 </li>
-<li class="entry" id="l4-m3"><h4>Ketchup Logic</h4>
+<li class="entry" id="l4-m3" data-cat="story"><h4>Ketchup Logic</h4>
 <p class="obj">Inmate outfit</p>
 <p>Wear the Inmate outfit and collect the ketchup packets. A black sedan attacks afterwards: get away and go back to Cletus.</p>
 </li>
-<li class="entry" id="l4-m4"><h4>Return of the Nearly-Dead</h4>
+<li class="entry" id="l4-m4" data-cat="story"><h4>Return of the Nearly-Dead</h4>
 <p>Find Hans Moleman in the pet cemetery, then drive to the Retirement Castle, beat Wiggum there and talk to Grampa.</p>
 <div class="box ach" id="ach-quad"><h4><span class="ra">RA</span> Quad Bike <span class="pts">10 pts</span></h4><p class="desc">Finish Return of the Nearly-Dead using only the ATV.</p><p>Use only the <b>ATV</b>, parked in the Royal King trailer park. You can't phone for it. Vans knock the ATV around and it's slow to build speed, so take both the graveyard and park shortcuts. One player found they could push Hans Moleman along with the ATV. <b>Hardcore:</b> save first.</p></div>
 </li>
-<li class="entry" id="l4-m5"><h4>Wolves Stole My Pills!</h4>
+<li class="entry" id="l4-m5" data-cat="story"><h4>Wolves Stole My Pills!</h4>
 <p>Get Grampa's pills back. Nelson sends you after a black sedan: collect the pills it drops while you dodge a second car. Then fetch caffeine pills from the Kwik-E-Mart and take them to Grampa.</p>
 </li>
-<li class="entry" id="l4-m6"><h4>The Cola Wars</h4>
+<li class="entry" id="l4-m6" data-cat="story"><h4>The Cola Wars</h4>
 <p class="obj">Police outfit</p>
 <p>Wear the Police outfit and collect 30 Buzz Cola cans around Evergreen Terrace.</p>
 </li>
-<li class="entry" id="l4-m7"><h4>From Outer Space</h4>
+<li class="entry" id="l4-m7" data-cat="story"><h4>From Outer Space</h4>
 <p>Talk to Apu, then destroy three cola delivery trucks and lose Wiggum on the way home.</p>
 <div class="box ach" id="ach-duff"><h4><span class="ra">RA</span> Duff Challenge <span class="pts">10 pts</span></h4><p class="desc">Finish From Outer Space using only the Duff Truck.</p><p>Use only the <b>Duff Truck</b> from Level 1. Drive the cola trucks into trees or corners so they keep backing up and hitting the same obstacle. The sign near the school and the trailer park sign are good for this. Lose Wiggum at the end by going into the Simpsons' house. One player reported heavy lag after the second truck was destroyed. <b>Hardcore:</b> save first.</p></div>
 <p class="small"><span class="ra">RA</span> <b>Marge Is Real</b> <span class="pts">10 pts</span> unlocks here.</p>
@@ -592,62 +592,62 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <p class="small muted">Free roam, area by area, so you can clear each part of the map in one visit. 7 cards, 20 wasps and 15 gags. Wasp numbers follow the source list, not the order you pass them. You can do this between any two missions; the collectibles don't depend on story progress.</p>
 <p class="small"><span class="tag gag">Gags</span> Two sources agree on 15.</p>
 <h3 id="l4-a1">Evergreen Terrace</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>Back garden of the blue house next to the Simpsons'.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Also in that back garden.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>Flanders' back garden.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>Wiggum's back garden.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>Also in Wiggum's back garden.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Boudoir Album</h4><p>In Bart's treehouse.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> TV</h4><p>Inside the Simpsons' house.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Back-garden swings</h4><p>Simpsons' back garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Barbecue grill</h4><p>Simpsons' back garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Talking tiki</h4><p>Simpsons' back garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Krusty lamp</h4><p>In Bart's bedroom, by the window over the garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Bomb shelter door</h4><p>Flanders' back garden.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>In Bart's bedroom.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>Back garden of the blue house next to the Simpsons'.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Also in that back garden.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>Flanders' back garden.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>Wiggum's back garden.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>Also in Wiggum's back garden.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Boudoir Album</h4><p>In Bart's treehouse.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> TV</h4><p>Inside the Simpsons' house.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Back-garden swings</h4><p>Simpsons' back garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Barbecue grill</h4><p>Simpsons' back garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Talking tiki</h4><p>Simpsons' back garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Krusty lamp</h4><p>In Bart's bedroom, by the window over the garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Bomb shelter door</h4><p>Flanders' back garden.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>In Bart's bedroom.</p></li>
 </ol>
 <h3 id="l4-a2">Kwik-E-Mart and gas station</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>On the Kwik-E-Mart roof.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>Gas station roof, behind the billboard.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>Also on the gas station roof.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Mr. Plow Jacket</h4><p>On the gas station roof next to the Kwik-E-Mart.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Frostillicus</h4><p>Kwik-E-Mart freezer.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Silent alarm</h4><p>Behind Apu's counter.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> ATM</h4><p>Inside the Kwik-E-Mart.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Larry the Looter arcade</h4><p>Inside the Kwik-E-Mart.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Squishee machine</h4><p>Inside the Kwik-E-Mart.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>On the Kwik-E-Mart roof.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>Gas station roof, behind the billboard.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>Also on the gas station roof.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Mr. Plow Jacket</h4><p>On the gas station roof next to the Kwik-E-Mart.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Frostillicus</h4><p>Kwik-E-Mart freezer.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Silent alarm</h4><p>Behind Apu's counter.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> ATM</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Larry the Looter arcade</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Squishee machine</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Kwik-E-Mart.</p></li>
 </ol>
 <h3 id="l4-a3">Burns&#x27; manor and the rich district</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>On Mr. Burns' chessboard.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>Also on the chessboard.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>On the staircase in the mansion's main hall.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>In Burns' library.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Burns Portrait</h4><p>In Burns' office. Press the switch on the bust and the painting opens. See <a href="#puzzles">puzzles</a>.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Red Blazer</h4><p>On the rooftops of the houses opposite the Mansion of Solid Gold.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>On Mr. Burns' chessboard.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>Also on the chessboard.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>On the staircase in the mansion's main hall.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>In Burns' library.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Burns Portrait</h4><p>In Burns' office. Press the switch on the bust and the painting opens. See <a href="#puzzles">puzzles</a>.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Red Blazer</h4><p>On the rooftops of the houses opposite the Mansion of Solid Gold.</p></li>
 </ol>
 <h3 id="l4-a4">Power plant</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>In the room outside Homer's workstation.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Radioactive gas tank</h4><p>Power plant car park.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Workstation lever</h4><p>Homer's desk inside the plant.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>In the room outside Homer's workstation.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Radioactive gas tank</h4><p>Power plant car park.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Workstation lever</h4><p>Homer's desk inside the plant.</p></li>
 </ol>
 <h3 id="l4-a5">Trailer park and Cletus&#x27;s farm</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>Royal King trailer park.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>Also in the trailer park.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>Behind the grain silo beside the barn.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Pepper Spray</h4><p>On top of a trailer in the trailer park.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Love Letter</h4><p>On the yellow metal bridge near Cletus's farm, on the way to the power plant.</p></li>
-<li class="entry car" data-kind="car"><h4><span class="tag car">Hidden car</span> ATV</h4><p>In the trailer park near a tree. Needed for Return of the Nearly-Dead.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>Royal King trailer park.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>Also in the trailer park.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>Behind the grain silo beside the barn.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Pepper Spray</h4><p>On top of a trailer in the trailer park.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Love Letter</h4><p>On the yellow metal bridge near Cletus's farm, on the way to the power plant.</p></li>
+<li class="entry car" data-kind="car" data-cat="collect car"><h4><span class="tag car">Hidden car</span> ATV</h4><p>In the trailer park near a tree. Needed for Return of the Nearly-Dead.</p></li>
 </ol>
 <h3 id="l4-a6">Springfield Elementary and the bridge</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On the steps behind the school.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>On the school roof.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>On the roof on the far side of the school.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>On top of the bridge control tower.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> &quot;Homer&quot; Bowling Ball</h4><p>On top of the bridge control tower, next to the broken bridge.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Fire extinguisher</h4><p>Inside the school.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Fire alarm</h4><p>Inside the school.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the school.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On the steps behind the school.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>On the school roof.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>On the roof on the far side of the school.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>On top of the bridge control tower.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> &quot;Homer&quot; Bowling Ball</h4><p>On top of the bridge control tower, next to the broken bridge.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Fire extinguisher</h4><p>Inside the school.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Fire alarm</h4><p>Inside the school.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the school.</p></li>
 </ol>
 <h2 id="l4-races">Races and bonus mission</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Race</th><th>Host</th><th>Where</th><th>Notes</th></tr></thead><tbody>
@@ -699,28 +699,28 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <h2 id="l5-missions">Missions</h2>
 <p class="small muted">Gold boxes are RetroAchievements tied to that mission. Do them on the first run if you can; failing one costs nothing, because every mission except the tutorial can be replayed from Mission Select.</p>
 <ol class="entries">
-<li class="entry" id="l5-m1"><h4>Incriminating Caffeine</h4>
+<li class="entry" id="l5-m1" data-cat="story"><h4>Incriminating Caffeine</h4>
 <p>Follow the Buzz Cola truck from the train station to the Social Club and pick up the packages it drops. <b>Before you finish:</b> remember mission 2 has the Monster Truck challenge. Find the truck by the stadium fountain first.</p>
 </li>
-<li class="entry" id="l5-m2"><h4>...and Baby Makes 8</h4>
+<li class="entry" id="l5-m2" data-cat="story"><h4>...and Baby Makes 8</h4>
 <p>Talk to Louie, then drive to the hospital and collect the octuplets from Dr. Hibbert while a Mafia limo chases you.</p>
 <div class="box ach" id="ach-monster"><h4><span class="ra">RA</span> Monster Truck <span class="pts">5 pts</span></h4><p class="desc">Finish ...and Baby Makes 8 using only the Obliteratatron Big Wheel Truck.</p><p>Use only the <b>Obliteratatron Big Wheel Truck</b>, parked by the fountain outside the stadium. It can't be phoned for. <b>One clean attempt:</b> a commenter found that failing and retrying can stop the achievement unlocking, so if you fail, reset the game and go again rather than retrying. To lose the mobsters, duck into Moe's, or smash their limos instead of running. The chase AI struggles around the Krusty Burger and construction site if you use the shortcuts. <b>Hardcore:</b> save just before starting, so a reset costs you nothing.</p></div>
 </li>
-<li class="entry" id="l5-m3"><h4>Eight Is Too Much</h4>
+<li class="entry" id="l5-m3" data-cat="story"><h4>Eight Is Too Much</h4>
 <p class="obj">Car Built For Homer (500 coins from Homer)</p>
 <p>Buy Homer's car, then ram the Shelbyville family's minivan and collect ten packs of the nappies it drops. Take them to Dr. Hibbert.</p>
 </li>
-<li class="entry" id="l5-m4"><h4>This Little Piggy</h4>
+<li class="entry" id="l5-m4" data-cat="story"><h4>This Little Piggy</h4>
 <p class="obj">American outfit</p>
 <p>Talk to Krusty, put on the American outfit, and follow Chief Wiggum from the police station to the DMV.</p>
 </li>
-<li class="entry" id="l5-m5"><h4>Never Trust a Snake</h4>
+<li class="entry" id="l5-m5" data-cat="story"><h4>Never Trust a Snake</h4>
 <p>Talk to Snake at the DMV, do his litter pick-up near the monorail station, then fetch the folder from inside the DMV.</p>
 </li>
-<li class="entry" id="l5-m6"><h4>Kwik Cash</h4>
+<li class="entry" id="l5-m6" data-cat="story"><h4>Kwik Cash</h4>
 <p>Help Snake wreck an armoured truck near the Googolplex while you avoid a police car.</p>
 </li>
-<li class="entry" id="l5-m7"><h4>Curious Curator</h4>
+<li class="entry" id="l5-m7" data-cat="story"><h4>Curious Curator</h4>
 <p>Bart gives you a lift. At the museum, wreck the curator's car and take the key, then deal with the skeleton inside. See the <a href="#puzzles">puzzles page</a>.</p>
 <p class="small"><span class="ra">RA</span> <b>Incriminating Caffeine</b> <span class="pts">10 pts</span> unlocks here.</p>
 </li>
@@ -729,54 +729,54 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <p class="small muted">Free roam, area by area, so you can clear each part of the map in one visit. 7 cards, 20 wasps and 6 gags. Wasp numbers follow the source list, not the order you pass them. You can do this between any two missions; the collectibles don't depend on story progress.</p>
 <p class="small"><span class="tag gag">Gags</span> Three sources agree on just 6 gags here.</p>
 <h3 id="l5-a1">Courthouse, Town Hall, Museum and Hospital</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>On the lawn outside Springfield General Hospital.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Near the gazebo outside the County Court House.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>On the Town Hall back steps.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>On the Natural History Museum steps.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>On the lawn outside Springfield General Hospital.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Near the gazebo outside the County Court House.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>On the Town Hall back steps.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>On the Natural History Museum steps.</p></li>
 </ol>
 <h3 id="l5-a2">Moe&#x27;s and the Social Club</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>On King Toot's roof, next to Moe's.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>On the Social Club roof.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>Also on the Social Club roof.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Prop 24 Sign</h4><p>On the roof of Moe's. Jump across from the next roof.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Pin Pals Shirt</h4><p>Outside the Legitimate Businessman's Social Club, on its steps.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Pickled egg jar</h4><p>Inside Moe's.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Slot machine</h4><p>Inside Moe's.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Love Tester</h4><p>Inside Moe's.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Flaming drinks</h4><p>Inside Moe's.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside Moe's.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>On King Toot's roof, next to Moe's.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>On the Social Club roof.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>Also on the Social Club roof.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Prop 24 Sign</h4><p>On the roof of Moe's. Jump across from the next roof.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Pin Pals Shirt</h4><p>Outside the Legitimate Businessman's Social Club, on its steps.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Pickled egg jar</h4><p>Inside Moe's.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Slot machine</h4><p>Inside Moe's.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Love Tester</h4><p>Inside Moe's.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Flaming drinks</h4><p>Inside Moe's.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside Moe's.</p></li>
 </ol>
 <h3 id="l5-a3">Train yard</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>Left of the moving trolley, by the stairs.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>Up the stairs left of the trolley.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>Also up those stairs.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>Again up those stairs.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Baby Feeder</h4><p>On a carriage near the water tower. Jump from the moving wagon onto the platform.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>Left of the moving trolley, by the stairs.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>Up the stairs left of the trolley.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>Also up those stairs.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>Again up those stairs.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Baby Feeder</h4><p>On a carriage near the water tower. Jump from the moving wagon onto the platform.</p></li>
 </ol>
 <h3 id="l5-a4">Police station, Krusty Burger, DMV and the construction site</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>On the police station steps.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Apu&#x27;s T-shirt</h4><p>Use the ramp by the Krusty Burger to jump onto the building under construction, then hop along the moving beams.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Chutney Squishee</h4><p>On the roof of the "For Sale" building near the Krusty Burger.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Dumpster</h4><p>Behind the Krusty Burger near the police station.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> DMV camera</h4><p>Inside the DMV.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the DMV.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>On the police station steps.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Apu&#x27;s T-shirt</h4><p>Use the ramp by the Krusty Burger to jump onto the building under construction, then hop along the moving beams.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Chutney Squishee</h4><p>On the roof of the "For Sale" building near the Krusty Burger.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Dumpster</h4><p>Behind the Krusty Burger near the police station.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> DMV camera</h4><p>Inside the DMV.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the DMV.</p></li>
 </ol>
 <h3 id="l5-a5">The monorail</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>On the street near the steps up to the damaged monorail train.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>On the monorail track, where the front carriage used to be.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>On top of Springfield Central monorail station.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>Also on top of the station.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Hot Dog</h4><p>On a section of the monorail track.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>On the street near the steps up to the damaged monorail train.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>On the monorail track, where the front carriage used to be.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>On top of Springfield Central monorail station.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>Also on top of the station.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Hot Dog</h4><p>On a section of the monorail track.</p></li>
 </ol>
 <h3 id="l5-a6">Sit &#x27;n&#x27; Rotate, the bank and the stadium</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>Underneath the Sit 'n' Rotate Room.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>Also under the Sit 'n' Rotate.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>On the bank roof, opposite the fire engine ladder ramp.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>On the ledge by the fountain outside the stadium.</p></li>
-<li class="entry car" data-kind="car"><h4><span class="tag car">Hidden car</span> Obliteratatron</h4><p>By the stadium fountain. Needed for mission 2.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>Underneath the Sit 'n' Rotate Room.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>Also under the Sit 'n' Rotate.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>On the bank roof, opposite the fire engine ladder ramp.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>On the ledge by the fountain outside the stadium.</p></li>
+<li class="entry car" data-kind="car" data-cat="collect car"><h4><span class="tag car">Hidden car</span> Obliteratatron</h4><p>By the stadium fountain. Needed for mission 2.</p></li>
 </ol>
 <h3 id="l5-a7">Matlock Expressway</h3><ol class="entries">
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Ganesh Costume</h4><p>On the unfinished stretch of the Matlock Expressway.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Ganesh Costume</h4><p>On the unfinished stretch of the Matlock Expressway.</p></li>
 </ol>
 <h2 id="l5-races">Races and bonus mission</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Race</th><th>Host</th><th>Where</th><th>Notes</th></tr></thead><tbody>
@@ -829,30 +829,30 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <h2 id="l6-missions">Missions</h2>
 <p class="small muted">Gold boxes are RetroAchievements tied to that mission. Do them on the first run if you can; failing one costs nothing, because every mission except the tutorial can be replayed from Mission Select.</p>
 <ol class="entries">
-<li class="entry" id="l6-m1"><h4>Going to the Lu&#x27;</h4>
+<li class="entry" id="l6-m1" data-cat="story"><h4>Going to the Lu&#x27;</h4>
 <p class="obj">School Bus</p>
 <p>Talk to Otto, take the bus, collect the kids and drive them to Krustylu Studios.</p>
 </li>
-<li class="entry" id="l6-m2"><h4>Getting Down with the Clown</h4>
+<li class="entry" id="l6-m2" data-cat="story"><h4>Getting Down with the Clown</h4>
 <p>Talk to Barney, follow the movie truck to the Observatory, then race Krusty's limo to the Squidport.</p>
 <div class="box ach" id="ach-pink"><h4><span class="ra">RA</span> Unfunny Pink Car <span class="pts">10 pts</span></h4><p class="desc">Finish Getting Down with the Clown using only the Planet Hype 50&#x27;s Car.</p><p>Use only the <b>Planet Hype 50's Car</b>, crashed into Planet Hype (reach it through the gap in the wall beside the building). It can't be phoned for. Cut through Krustylu Studios to reach the truck sooner. Bumping the limo driver's car at speed, or parking across the limo's path, stops it getting a head start. One player says going the other way, towards the dock, is faster. Sometimes the clown car fails its ramp jump and hands you first place. <b>Hardcore:</b> save first.</p></div>
 </li>
-<li class="entry" id="l6-m3"><h4>Lab Coat Caper</h4>
+<li class="entry" id="l6-m3" data-cat="story"><h4>Lab Coat Caper</h4>
 <p>Follow Professor Frink to the Observatory and talk to him.</p>
 </li>
-<li class="entry" id="l6-m4"><h4>Duff for Me, Duff for You</h4>
+<li class="entry" id="l6-m4" data-cat="story"><h4>Duff for Me, Duff for You</h4>
 <p>Hit a Duff truck at the brewery until it drops what you need, then take it back to the brewery.</p>
 <div class="box ach" id="ach-cola"><h4><span class="ra">RA</span> Cola Challenge <span class="pts">10 pts</span></h4><p class="desc">Finish Duff For Me, Duff For You using only the Cola Truck.</p><p>Use only the <b>Cola Truck</b> from Level 5. The timer only starts once you get into the Cola Truck, so you can walk to the brewery first. Park in front of the Duff truck so that it rams you; that counts for the box-breaking hits. Car surfing to the lab skips the long opening drive. Players call the last part very tight because the Duff truck is fast. <b>Hardcore:</b> save first.</p></div>
 </li>
-<li class="entry" id="l6-m5"><h4>Full Metal Jackass</h4>
+<li class="entry" id="l6-m5" data-cat="story"><h4>Full Metal Jackass</h4>
 <p>Skinner takes the item from you. Wreck his sedan to get it back, then go to Krustylu Studios.</p>
 <div class="box ach" id="ach-plow"><h4><span class="ra">RA</span> Plow King Challenge <span class="pts">10 pts</span></h4><p class="desc">Finish Full Metal Jackass using only the Plow King.</p><p>Use only the <b>Plow King</b> from Level 1. Start the mission, then use Restart so you begin inside the Plow King. Reverse and steer left, and Skinner's car keeps ramming you until it blows up. Blocking his left side can push him into Krusty's studios. If the ramming plan doesn't work for you, a normal chase is fine; there's time to spare. Bug: his car can clip into the bridge and explode early. <b>Hardcore:</b> save first.</p></div>
 </li>
-<li class="entry" id="l6-m6"><h4>Set to Kill</h4>
+<li class="entry" id="l6-m6" data-cat="story"><h4>Set to Kill</h4>
 <p class="obj">Globex Super Villain Car (600 coins from Kearney)</p>
 <p>Buy the Globex car from Kearney at the Krustylu entrance, destroy the stands and report back to Krusty.</p>
 </li>
-<li class="entry" id="l6-m7"><h4>Kang and Kodos Strike Back</h4>
+<li class="entry" id="l6-m7" data-cat="story"><h4>Kang and Kodos Strike Back</h4>
 <p class="obj">70&#x27;s Sports Car, with Homer</p>
 <p>Race the black sedan to the Duff Brewery.</p>
 <p class="small"><span class="ra">RA</span> <b>Milking the Pigs</b> <span class="pts">10 pts</span> unlocks here.</p>
@@ -862,61 +862,61 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <p class="small muted">Free roam, area by area, so you can clear each part of the map in one visit. 7 cards, 20 wasps and 11 gags. Wasp numbers follow the source list, not the order you pass them. You can do this between any two missions; the collectibles don't depend on story progress.</p>
 <p class="small"><span class="tag gag">Gags</span> Two sources list the same 11.</p>
 <h3 id="l6-a1">Observatory and Ye Olde Off-Ramp Inn</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>Outside the Observatory.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Also outside the Observatory.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>At the Off-Ramp Inn, downhill from the Observatory.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Gabbo Doll</h4><p>In a hidden corner beside the road between the Off-Ramp Inn and the Observatory, near a phone booth.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Alarm</h4><p>Inside the Observatory.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Perpetual motion machine</h4><p>On the Observatory desk.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Telescope</h4><p>Inside the Observatory.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Monkey in the matter transporter</h4><p>Inside the Observatory.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Observatory.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>Outside the Observatory.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Also outside the Observatory.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>At the Off-Ramp Inn, downhill from the Observatory.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Gabbo Doll</h4><p>In a hidden corner beside the road between the Off-Ramp Inn and the Observatory, near a phone booth.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Alarm</h4><p>Inside the Observatory.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Perpetual motion machine</h4><p>On the Observatory desk.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Telescope</h4><p>Inside the Observatory.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Monkey in the matter transporter</h4><p>Inside the Observatory.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Observatory.</p></li>
 </ol>
 <h3 id="l6-a2">Kamp Krusty</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>At Kamp Krusty.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>Also at Kamp Krusty.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Bart&#x27;s Flying Hamster Project</h4><p>On the broken bridge near Kamp Krusty.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Flag</h4><p>Kamp Krusty.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Boar&#x27;s head</h4><p>Kamp Krusty.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>At Kamp Krusty.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>Also at Kamp Krusty.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Bart&#x27;s Flying Hamster Project</h4><p>On the broken bridge near Kamp Krusty.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Flag</h4><p>Kamp Krusty.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Boar&#x27;s head</h4><p>Kamp Krusty.</p></li>
 </ol>
 <h3 id="l6-a3">The dam</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>Over the broken railing at the dam.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>Through the door in the dam wall.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>Over the broken railing at the dam.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>Through the door in the dam wall.</p></li>
 </ol>
 <h3 id="l6-a4">Duff Brewery</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>Smash the glass billboard near the blimp.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>Under the Duff blimp.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Itchy &amp; Scratchy Cel</h4><p>Next to the Duff blimp.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>Smash the glass billboard near the blimp.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>Under the Duff blimp.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Itchy &amp; Scratchy Cel</h4><p>Next to the Duff blimp.</p></li>
 </ol>
 <h3 id="l6-a5">Krustylu Studios</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>On the TV set.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>Inside the studios.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>On the Krusty show set.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>On the TV set.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>Inside the studios.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>On the Krusty show set.</p></li>
 </ol>
 <h3 id="l6-a6">C-Spanker and the boardwalk</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>On board the C-Spanker.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>On board the C-Spanker.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>On board the C-Spanker.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>On the boardwalk before the lighthouse.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Australia Boot</h4><p>On the shipping containers on the C-Spanker. Reach them using the crane on the boardwalk.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Crane</h4><p>On top of the C-Spanker.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>On board the C-Spanker.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>On board the C-Spanker.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>On board the C-Spanker.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>On the boardwalk before the lighthouse.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Australia Boot</h4><p>On the shipping containers on the C-Spanker. Reach them using the crane on the boardwalk.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Crane</h4><p>On top of the C-Spanker.</p></li>
 </ol>
 <h3 id="l6-a7">Planet Hype, the Bowlarama and the Android&#x27;s Dungeon</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On the Planet Hype roof.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>Above the middle strut on the Bowlarama roof.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>On the Android's Dungeon roof. Use the vent at the back of the shop.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>Also on that roof.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Bart T-shirt</h4><p>On top of the spinning planet at Planet Hype.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Radioactive Man #1</h4><p>Floating above the street near Wall E. Weasel's and the Android's Dungeon. Use the Itchy &amp; Scratchy truck as a step.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Robot with a knife</h4><p>Inside the Android's Dungeon.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Radioactive Man cut-out</h4><p>Inside the Android's Dungeon.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Yellow dumpster</h4><p>Across from the Krusty Burger, by the Android's Dungeon.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Ball drop</h4><p>At Wall E. Weasel's.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Android's Dungeon.</p></li>
-<li class="entry car" data-kind="car"><h4><span class="tag car">Hidden car</span> Planet Hype 50&#x27;s Car</h4><p>Crashed into Planet Hype. Needed for mission 2.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On the Planet Hype roof.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>Above the middle strut on the Bowlarama roof.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>On the Android's Dungeon roof. Use the vent at the back of the shop.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>Also on that roof.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Bart T-shirt</h4><p>On top of the spinning planet at Planet Hype.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Radioactive Man #1</h4><p>Floating above the street near Wall E. Weasel's and the Android's Dungeon. Use the Itchy &amp; Scratchy truck as a step.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Robot with a knife</h4><p>Inside the Android's Dungeon.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Radioactive Man cut-out</h4><p>Inside the Android's Dungeon.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Yellow dumpster</h4><p>Across from the Krusty Burger, by the Android's Dungeon.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Ball drop</h4><p>At Wall E. Weasel's.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Android's Dungeon.</p></li>
+<li class="entry car" data-kind="car" data-cat="collect car"><h4><span class="tag car">Hidden car</span> Planet Hype 50&#x27;s Car</h4><p>Crashed into Planet Hype. Needed for mission 2.</p></li>
 </ol>
 <h3 id="l6-a8">Casino and Squidport entrance</h3><ol class="entries">
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> &quot;Bort&quot; License Plate</h4><p>In the air by Lance Murdock's stunt jump near the Casino: launch off the jump and fly through the rings to grab it. <span class="tag unc">Unconfirmed</span> Wikisimpsons says it's through the Suicycle rings; StrategyWiki says it hangs above the jump at the Casino. Probably the same spot.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> &quot;Bort&quot; License Plate</h4><p>In the air by Lance Murdock's stunt jump near the Casino: launch off the jump and fly through the rings to grab it. <span class="tag unc">Unconfirmed</span> Wikisimpsons says it's through the Suicycle rings; StrategyWiki says it hangs above the jump at the Casino. Probably the same spot.</p></li>
 </ol>
 <h2 id="l6-races">Races and bonus mission</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Race</th><th>Host</th><th>Where</th><th>Notes</th></tr></thead><tbody>
@@ -968,29 +968,29 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <h2 id="l7-missions">Missions</h2>
 <p class="small muted">Gold boxes are RetroAchievements tied to that mission. Do them on the first run if you can; failing one costs nothing, because every mission except the tutorial can be replayed from Mission Select.</p>
 <ol class="entries">
-<li class="entry" id="l7-m1"><h4>Rigor Motors</h4>
+<li class="entry" id="l7-m1" data-cat="story"><h4>Rigor Motors</h4>
 <p>Talk to Lisa at home. Collect a first aid kit from Flanders, boards from Cletus's shack and a chainsaw from Moe, then go home and talk to Comic Book Guy at the playground.</p>
 <div class="box ach" id="ach-armor"><h4><span class="ra">RA</span> Armored Challenge <span class="pts">10 pts</span></h4><p class="desc">Finish Rigor Motors using only the Armored Truck.</p><p>Use only the <b>Armored Truck</b> from Level 6. Getting in and out is the slow part. Jump onto the truck's bonnet to skip the long entry animation, and park it well before you talk to Flanders and Moe. <b>Hardcore:</b> save first.</p></div>
 </li>
-<li class="entry" id="l7-m2"><h4>Long Black Probes</h4>
+<li class="entry" id="l7-m2" data-cat="story"><h4>Long Black Probes</h4>
 <p class="obj">Zombie Car (500 coins from the graveyard zombie)</p>
 <p>Buy the Zombie Car, talk to Comic Book Guy, then follow the black car until it reaches the power plant.</p>
 </li>
-<li class="entry" id="l7-m3"><h4>Pocket Protector</h4>
+<li class="entry" id="l7-m3" data-cat="story"><h4>Pocket Protector</h4>
 <p class="obj">Hover car</p>
 <p>Talk to Frink, pick up nuclear waste at the power plant entrance and carry it to the tractor beam over the playground without crashing; a crash sends you back for more. Then talk to Lisa.</p>
 </li>
-<li class="entry" id="l7-m4"><h4>There&#x27;s Something About Monty</h4>
+<li class="entry" id="l7-m4" data-cat="story"><h4>There&#x27;s Something About Monty</h4>
 <p>Talk to Lisa, reach your car within 30 seconds and drive to the power plant. Lose the black car near the Kwik-E-Mart, then climb the wreckage to Burns' office.</p>
 <div class="box ach" id="ach-rc"><h4><span class="ra">RA</span> Radio-Controlled <span class="pts">10 pts</span></h4><p class="desc">Finish There&#x27;s Something About Monty using only the R/C Buggy.</p><p>Use only the <b>R/C Buggy</b>, on the Krusty Burger roof near the Kwik-E-Mart. You can't phone for it. It's slow and twitchy: tap <span class="btn"><span class="kx">A</span><span class="kp">&#x2715;</span></span> to accelerate rather than holding it, tap the D-pad to steer, and brake before corners. Go round the cemetery jump rather than over it. One commenter says pressing <span class="btn"><span class="kx">View</span><span class="kp">Select</span></span> mid-jump drops you on the street outside the gate. Another nearly failed the truck skip, so be careful with it. <b>Hardcore:</b> save first.</p></div>
 </li>
-<li class="entry" id="l7-m5"><h4>Alien &quot;Auto&quot;topsy Part I</h4>
+<li class="entry" id="l7-m5" data-cat="story"><h4>Alien &quot;Auto&quot;topsy Part I</h4>
 <p>Talk to Burns, pick up the waste and get it to the playground tractor beam without it exploding.</p>
 </li>
-<li class="entry" id="l7-m6"><h4>Alien &quot;Auto&quot;topsy Part II</h4>
+<li class="entry" id="l7-m6" data-cat="story"><h4>Alien &quot;Auto&quot;topsy Part II</h4>
 <p>With Snake on board, avoid the black car on the way past the Simpsons' house, then carry waste from the plant to the tractor beam.</p>
 </li>
-<li class="entry" id="l7-m7"><h4>Alien &quot;Auto&quot;topsy Part III</h4>
+<li class="entry" id="l7-m7" data-cat="story"><h4>Alien &quot;Auto&quot;topsy Part III</h4>
 <p class="obj">Grampa&#x27;s car</p>
 <p>Race the black car to the power plant, carry waste back to the school, lose the black car near the house with the Krusty glass, then reach the playground within 30 seconds. Rough timings: about 1:35 to the plant, a minute to grab a barrel, and 30 seconds for the final run. Tap <span class="btn"><span class="kx">A</span><span class="kp">&#x2715;</span></span> into corners instead of braking. Use the shortcuts past the Krusty Burger, the cemetery and the barn. Lead the sedan through the house hallway, where it tends to get stuck. <b>Slow down before the playground jump</b>, or you'll hit the batting cage and the barrel blows up.</p>
 <div class="box later"><h4><span class="ra">RA</span> I Can't See Anything <span class="pts">10 pts</span></h4><p>Not now. Finish this mission <b>normally</b> first so Halloween Havoc unlocks cleanly. Then replay it with the cheat: <a href="#cheatach">cleanup step</a>.</p></div>
@@ -1001,63 +1001,63 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <p class="small muted">Free roam, area by area, so you can clear each part of the map in one visit. 7 cards, 20 wasps and 15 gags. Wasp numbers follow the source list, not the order you pass them. You can do this between any two missions; the collectibles don't depend on story progress.</p>
 <p class="small"><span class="tag gag">Gags</span> Two sources agree on 15. One RetroAchievements commenter says the gags inside the school and in the Simpsons' living room didn't appear at first, which makes it look like one is missing. If the count is stuck, try those two again later.</p>
 <h3 id="l7-a1">Evergreen Terrace</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>Above the seesaw in the Evergreen Terrace playground.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Back garden of the blue house to the right of the Simpsons'.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>Along the fence between the Simpsons' and Flanders' houses.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>Flanders' back garden.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>Wiggum's back garden.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Soul Donut</h4><p>On top of the Flanders' bomb shelter.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Krusty Doll</h4><p>On the slide in the playground near the Simpsons' house.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> TV</h4><p>Inside the Simpsons' house. May not appear straight away (see note).</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Back-garden swings</h4><p>Simpsons' back garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Talking tiki</h4><p>Simpsons' back garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Krusty lamp</h4><p>In Bart's bedroom.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Clown bed</h4><p>In Bart's bedroom.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Bomb shelter door</h4><p>Flanders' back garden.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Playground swings</h4><p>In the playground near the Simpsons' house.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>In Bart's bedroom.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 1</h4><p>Above the seesaw in the Evergreen Terrace playground.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 2</h4><p>Back garden of the blue house to the right of the Simpsons'.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 3</h4><p>Along the fence between the Simpsons' and Flanders' houses.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 4</h4><p>Flanders' back garden.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 5</h4><p>Wiggum's back garden.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Soul Donut</h4><p>On top of the Flanders' bomb shelter.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Krusty Doll</h4><p>On the slide in the playground near the Simpsons' house.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> TV</h4><p>Inside the Simpsons' house. May not appear straight away (see note).</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Back-garden swings</h4><p>Simpsons' back garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Talking tiki</h4><p>Simpsons' back garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Krusty lamp</h4><p>In Bart's bedroom.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Clown bed</h4><p>In Bart's bedroom.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Bomb shelter door</h4><p>Flanders' back garden.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Playground swings</h4><p>In the playground near the Simpsons' house.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>In Bart's bedroom.</p></li>
 </ol>
 <h3 id="l7-a2">Kwik-E-Mart, Lard Lad and Krusty Burger</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>On top of the Kwik-E-Mart.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>On the gas station roof next to the Kwik-E-Mart.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>On top of the Lard Lad Donuts shop.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>On the Krusty Burger roof. Climb up using the abandoned fire engine.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Time Travel Toaster</h4><p>On the shoulder of the Lard Lad statue.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Frostillicus</h4><p>Kwik-E-Mart freezer.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Silent alarm</h4><p>Behind the counter.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> ATM</h4><p>Inside the Kwik-E-Mart.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Larry the Looter arcade</h4><p>Inside the Kwik-E-Mart.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Squishee machine</h4><p>Inside the Kwik-E-Mart.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Kwik-E-Mart.</p></li>
-<li class="entry car" data-kind="car"><h4><span class="tag car">Hidden car</span> R/C Buggy</h4><p>On the Krusty Burger roof. Needed for mission 4.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 6</h4><p>On top of the Kwik-E-Mart.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 7</h4><p>On the gas station roof next to the Kwik-E-Mart.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 8</h4><p>On top of the Lard Lad Donuts shop.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 9</h4><p>On the Krusty Burger roof. Climb up using the abandoned fire engine.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Time Travel Toaster</h4><p>On the shoulder of the Lard Lad statue.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Frostillicus</h4><p>Kwik-E-Mart freezer.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Silent alarm</h4><p>Behind the counter.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> ATM</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Larry the Looter arcade</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Squishee machine</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the Kwik-E-Mart.</p></li>
+<li class="entry car" data-kind="car" data-cat="collect car"><h4><span class="tag car">Hidden car</span> R/C Buggy</h4><p>On the Krusty Burger roof. Needed for mission 4.</p></li>
 </ol>
 <h3 id="l7-a3">Springfield Elementary</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>In the school playground.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>Also in the playground.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>On the school roof.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>On the other part of the school roof.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Human Cookbook</h4><p>On the slide in the school playground.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Fire extinguisher</h4><p>Inside the school. May not appear straight away (see note).</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Fire alarm</h4><p>Inside the school.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the school.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 10</h4><p>In the school playground.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 11</h4><p>Also in the playground.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 12</h4><p>On the school roof.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 13</h4><p>On the other part of the school roof.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Human Cookbook</h4><p>On the slide in the school playground.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Fire extinguisher</h4><p>Inside the school. May not appear straight away (see note).</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Fire alarm</h4><p>Inside the school.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Outfits</h4><p>Inside the school.</p></li>
 </ol>
 <h3 id="l7-a4">Bridges and the cemetery</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>In front of the blocked-off bridge near the school.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>On top of the bridge near Cletus's shack.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Hell Toupee</h4><p>On the floating coffins in the river through the cemetery.</p></li>
-<li class="entry shop" data-kind="shop"><h4><span class="tag shop">Shop</span> Zombie Car</h4><p>The zombie in the graveyard sells it for 500.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 14</h4><p>In front of the blocked-off bridge near the school.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 15</h4><p>On top of the bridge near Cletus's shack.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Hell Toupee</h4><p>On the floating coffins in the river through the cemetery.</p></li>
+<li class="entry shop" data-kind="shop" data-cat="collect shop"><h4><span class="tag shop">Shop</span> Zombie Car</h4><p>The zombie in the graveyard sells it for 500.</p></li>
 </ol>
 <h3 id="l7-a5">Trailer park and the farm</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>On top of a trailer in the Royal King trailer park.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On top of another trailer.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>On top of the silo near the barn.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> Monkey&#x27;s Paw</h4><p>Floating next to the grain silo in the barn field.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 16</h4><p>On top of a trailer in the Royal King trailer park.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 17</h4><p>On top of another trailer.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 18</h4><p>On top of the silo near the barn.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> Monkey&#x27;s Paw</h4><p>Floating next to the grain silo in the barn field.</p></li>
 </ol>
 <h3 id="l7-a6">Power plant</h3><ol class="entries">
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>In the power plant car park.</p></li>
-<li class="entry wasp" data-kind="wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>In Mr. Burns' study above the plant.</p></li>
-<li class="entry card" data-kind="card"><h4><span class="tag card">Card</span> &quot;Smarch&quot; Calendar</h4><p>In Mr. Burns' office at the power plant.</p></li>
-<li class="entry gag" data-kind="gag"><h4><span class="tag gag">Gag</span> Radioactive gas tank</h4><p>Power plant car park.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 19</h4><p>In the power plant car park.</p></li>
+<li class="entry wasp" data-kind="wasp" data-cat="collect wasp"><h4><span class="tag wasp">Wasp</span> Wasp 20</h4><p>In Mr. Burns' study above the plant.</p></li>
+<li class="entry card" data-kind="card" data-cat="collect card"><h4><span class="tag card">Card</span> &quot;Smarch&quot; Calendar</h4><p>In Mr. Burns' office at the power plant.</p></li>
+<li class="entry gag" data-kind="gag" data-cat="collect gag"><h4><span class="tag gag">Gag</span> Radioactive gas tank</h4><p>Power plant car park.</p></li>
 </ol>
 <h2 id="l7-races">Races and bonus mission</h2>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Race</th><th>Host</th><th>Where</th><th>Notes</th></tr></thead><tbody>
@@ -1155,83 +1155,83 @@ ul.check li::before{content:"\2610  ";font-weight:800}
 <tr><td><b>Total</b></td><td class="n" id="ach-count-total"><b>69</b></td><td class="n" id="ach-pts-total"><b>620</b></td></tr></tbody></table></div>
 <div id="achlist">
 <h2 data-cat="story">Story</h2>
-<div class="tro" data-cat="story" data-pts="2"><h4>The Cola Caper <span class="pts">2 pts</span></h4><p class="desc">Level 1 &middot; Finish the tutorial.</p><p>Pops as soon as the opening tutorial ends. It can't be replayed from Mission Select, but you can't skip it either. <a href="#l1-m0">Level 1</a></p></div>
-<div class="tro" data-cat="story" data-pts="10"><h4>Homer&#x27;s Day <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Finish all missions from Level 1.</p><p>Finish mission 7, The Fat and Furious. <a href="#l1-m7">Level 1</a></p></div>
-<div class="tro" data-cat="story" data-pts="10"><h4>Bart Goes Downtown <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Finish all missions from Level 2.</p><p>Finish Cell-Outs. <a href="#l2-m7">Level 2</a></p></div>
-<div class="tro" data-cat="story" data-pts="10"><h4>Harbour Hustle <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Finish all missions from Level 3.</p><p>Finish The Old Pirate and the Sea. <a href="#l3-m7">Level 3</a></p></div>
-<div class="tro" data-cat="story" data-pts="10"><h4>Marge Is Real <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Finish all missions from Level 4.</p><p>Finish From Outer Space. <a href="#l4-m7">Level 4</a></p></div>
-<div class="tro" data-cat="story" data-pts="10"><h4>Incriminating Caffeine <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Finish all missions from Level 5.</p><p>Finish Curious Curator. <a href="#l5-m7">Level 5</a></p></div>
-<div class="tro" data-cat="story" data-pts="10"><h4>Milking the Pigs <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Finish all missions from Level 6.</p><p>Finish Kang and Kodos Strike Back. <a href="#l6-m7">Level 6</a></p></div>
-<div class="tro" data-cat="story" data-pts="25"><h4>Halloween Havoc <span class="pts">25 pts</span></h4><p class="desc">Level 7 &middot; Finish all missions from Level 7.</p><p>Finish Alien "Auto"topsy Part III <b>without</b> any cheat on. <a href="#l7-m7">Level 7</a></p></div>
+<div class="tro" data-cat="story" data-pts="2" id="ach-229593" data-ach="ach-229593"><h4>The Cola Caper <span class="pts">2 pts</span></h4><p class="desc">Level 1 &middot; Finish the tutorial.</p><p>Pops as soon as the opening tutorial ends. It can't be replayed from Mission Select, but you can't skip it either. <a href="#l1-m0">Level 1</a></p></div>
+<div class="tro" data-cat="story" data-pts="10" id="ach-229600" data-ach="ach-229600"><h4>Homer&#x27;s Day <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Finish all missions from Level 1.</p><p>Finish mission 7, The Fat and Furious. <a href="#l1-m7">Level 1</a></p></div>
+<div class="tro" data-cat="story" data-pts="10" id="ach-229607" data-ach="ach-229607"><h4>Bart Goes Downtown <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Finish all missions from Level 2.</p><p>Finish Cell-Outs. <a href="#l2-m7">Level 2</a></p></div>
+<div class="tro" data-cat="story" data-pts="10" id="ach-229614" data-ach="ach-229614"><h4>Harbour Hustle <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Finish all missions from Level 3.</p><p>Finish The Old Pirate and the Sea. <a href="#l3-m7">Level 3</a></p></div>
+<div class="tro" data-cat="story" data-pts="10" id="ach-229621" data-ach="ach-229621"><h4>Marge Is Real <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Finish all missions from Level 4.</p><p>Finish From Outer Space. <a href="#l4-m7">Level 4</a></p></div>
+<div class="tro" data-cat="story" data-pts="10" id="ach-229628" data-ach="ach-229628"><h4>Incriminating Caffeine <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Finish all missions from Level 5.</p><p>Finish Curious Curator. <a href="#l5-m7">Level 5</a></p></div>
+<div class="tro" data-cat="story" data-pts="10" id="ach-229635" data-ach="ach-229635"><h4>Milking the Pigs <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Finish all missions from Level 6.</p><p>Finish Kang and Kodos Strike Back. <a href="#l6-m7">Level 6</a></p></div>
+<div class="tro" data-cat="story" data-pts="25" id="ach-229642" data-ach="ach-229642"><h4>Halloween Havoc <span class="pts">25 pts</span></h4><p class="desc">Level 7 &middot; Finish all missions from Level 7.</p><p>Finish Alien "Auto"topsy Part III <b>without</b> any cheat on. <a href="#l7-m7">Level 7</a></p></div>
 <h2 data-cat="vehicles">Vehicles</h2>
-<div class="tro" data-cat="vehicles" data-pts="10"><h4>Surveillance Van <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Unlock all vehicles from Level 1.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l1-veh">Level 1 vehicle list</a></p></div>
-<div class="tro" data-cat="vehicles" data-pts="10"><h4>WWII Vehicle <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Unlock all vehicles from Level 2.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l2-veh">Level 2 vehicle list</a></p></div>
-<div class="tro" data-cat="vehicles" data-pts="10"><h4>Book Burning Van <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Unlock all vehicles from Level 3.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l3-veh">Level 3 vehicle list</a></p></div>
-<div class="tro" data-cat="vehicles" data-pts="10"><h4>Krusty&#x27;s Limo <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Unlock all vehicles from Level 4.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l4-veh">Level 4 vehicle list</a></p></div>
-<div class="tro" data-cat="vehicles" data-pts="10"><h4>El Carro Loco <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Unlock all vehicles from Level 5.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l5-veh">Level 5 vehicle list</a></p></div>
-<div class="tro" data-cat="vehicles" data-pts="10"><h4>36 Stutz Bearcat <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Unlock all vehicles from Level 6.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l6-veh">Level 6 vehicle list</a></p></div>
-<div class="tro" data-cat="vehicles" data-pts="10"><h4>Hearse <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Unlock all vehicles from Level 7.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l7-veh">Level 7 vehicle list</a> <a class="small" href="https://retroachievements.org/achievement/229663" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="vehicles" data-pts="10" id="ach-229657" data-ach="ach-229657"><h4>Surveillance Van <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Unlock all vehicles from Level 1.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l1-veh">Level 1 vehicle list</a></p></div>
+<div class="tro" data-cat="vehicles" data-pts="10" id="ach-229658" data-ach="ach-229658"><h4>WWII Vehicle <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Unlock all vehicles from Level 2.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l2-veh">Level 2 vehicle list</a></p></div>
+<div class="tro" data-cat="vehicles" data-pts="10" id="ach-229659" data-ach="ach-229659"><h4>Book Burning Van <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Unlock all vehicles from Level 3.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l3-veh">Level 3 vehicle list</a></p></div>
+<div class="tro" data-cat="vehicles" data-pts="10" id="ach-229660" data-ach="ach-229660"><h4>Krusty&#x27;s Limo <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Unlock all vehicles from Level 4.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l4-veh">Level 4 vehicle list</a></p></div>
+<div class="tro" data-cat="vehicles" data-pts="10" id="ach-229661" data-ach="ach-229661"><h4>El Carro Loco <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Unlock all vehicles from Level 5.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l5-veh">Level 5 vehicle list</a></p></div>
+<div class="tro" data-cat="vehicles" data-pts="10" id="ach-229662" data-ach="ach-229662"><h4>36 Stutz Bearcat <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Unlock all vehicles from Level 6.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l6-veh">Level 6 vehicle list</a></p></div>
+<div class="tro" data-cat="vehicles" data-pts="10" id="ach-229663" data-ach="ach-229663"><h4>Hearse <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Unlock all vehicles from Level 7.</p><p>Buy every car on sale, win all three street races and finish the bonus mission. <a href="#l7-veh">Level 7 vehicle list</a> <a class="small" href="https://retroachievements.org/achievement/229663" rel="noopener">RA page &#8599;</a></p></div>
 <h2 data-cat="clothing">Clothing</h2>
-<div class="tro" data-cat="clothing" data-pts="10"><h4>King Size Homer <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Buy all clothing from Level 1.</p><p>Buy the level's three outfits. <a href="#l1-out">Level 1 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229664" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="clothing" data-pts="10"><h4>Bart Star <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Buy all clothing from Level 2.</p><p>Buy the level's three outfits. <a href="#l2-out">Level 2 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229665" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="clothing" data-pts="10"><h4>Summer of 4 ft.2 <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Buy all clothing from Level 3.</p><p>Buy the level's three outfits. <a href="#l3-out">Level 3 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229666" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="clothing" data-pts="10"><h4>Scenes from the Class Struggle in Springfield <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Buy all clothing from Level 4.</p><p>Buy the level's three outfits. <a href="#l4-out">Level 4 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229667" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="clothing" data-pts="10"><h4>Much Apu About Nothing <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Buy all clothing from Level 5.</p><p>Buy the level's three outfits. <a href="#l5-out">Level 5 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229668" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="clothing" data-pts="10"><h4>Bartman #1 <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Buy all clothing from Level 6.</p><p>Buy the level's three outfits. <a href="#l6-out">Level 6 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229669" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="clothing" data-pts="10"><h4>Tree House of Horror - 4 <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Buy all clothing from Level 7.</p><p>Buy the level's three outfits. <a href="#l7-out">Level 7 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229670" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="clothing" data-pts="10" id="ach-229664" data-ach="ach-229664"><h4>King Size Homer <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Buy all clothing from Level 1.</p><p>Buy the level's three outfits. <a href="#l1-out">Level 1 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229664" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="clothing" data-pts="10" id="ach-229665" data-ach="ach-229665"><h4>Bart Star <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Buy all clothing from Level 2.</p><p>Buy the level's three outfits. <a href="#l2-out">Level 2 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229665" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="clothing" data-pts="10" id="ach-229666" data-ach="ach-229666"><h4>Summer of 4 ft.2 <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Buy all clothing from Level 3.</p><p>Buy the level's three outfits. <a href="#l3-out">Level 3 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229666" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="clothing" data-pts="10" id="ach-229667" data-ach="ach-229667"><h4>Scenes from the Class Struggle in Springfield <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Buy all clothing from Level 4.</p><p>Buy the level's three outfits. <a href="#l4-out">Level 4 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229667" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="clothing" data-pts="10" id="ach-229668" data-ach="ach-229668"><h4>Much Apu About Nothing <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Buy all clothing from Level 5.</p><p>Buy the level's three outfits. <a href="#l5-out">Level 5 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229668" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="clothing" data-pts="10" id="ach-229669" data-ach="ach-229669"><h4>Bartman #1 <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Buy all clothing from Level 6.</p><p>Buy the level's three outfits. <a href="#l6-out">Level 6 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229669" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="clothing" data-pts="10" id="ach-229670" data-ach="ach-229670"><h4>Tree House of Horror - 4 <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Buy all clothing from Level 7.</p><p>Buy the level's three outfits. <a href="#l7-out">Level 7 outfits</a> <a class="small" href="https://retroachievements.org/achievement/229670" rel="noopener">RA page &#8599;</a></p></div>
 <h2 data-cat="wasps">Wasp cameras</h2>
-<div class="tro" data-cat="wasps" data-pts="10"><h4>Wasp Killer I <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Destroy all wasps from Level 1.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l1-sweep">Level 1 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229671" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="wasps" data-pts="10"><h4>Wasp Killer II <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Destroy all wasps from Level 2.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l2-sweep">Level 2 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229672" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="wasps" data-pts="10"><h4>Wasp Killer III <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Destroy all wasps from Level 3.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l3-sweep">Level 3 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229673" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="wasps" data-pts="10"><h4>Wasp Killer IV <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Destroy all wasps from Level 4.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l4-sweep">Level 4 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229674" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="wasps" data-pts="10"><h4>Wasp Killer V <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Destroy all wasps from Level 5.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l5-sweep">Level 5 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229675" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="wasps" data-pts="10"><h4>Wasp Killer VI <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Destroy all wasps from Level 6.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l6-sweep">Level 6 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229676" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="wasps" data-pts="10"><h4>Wasp Killer VII <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Destroy all wasps from Level 7.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l7-sweep">Level 7 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229677" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="wasps" data-pts="10" id="ach-229671" data-ach="ach-229671"><h4>Wasp Killer I <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Destroy all wasps from Level 1.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l1-sweep">Level 1 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229671" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="wasps" data-pts="10" id="ach-229672" data-ach="ach-229672"><h4>Wasp Killer II <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Destroy all wasps from Level 2.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l2-sweep">Level 2 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229672" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="wasps" data-pts="10" id="ach-229673" data-ach="ach-229673"><h4>Wasp Killer III <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Destroy all wasps from Level 3.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l3-sweep">Level 3 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229673" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="wasps" data-pts="10" id="ach-229674" data-ach="ach-229674"><h4>Wasp Killer IV <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Destroy all wasps from Level 4.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l4-sweep">Level 4 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229674" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="wasps" data-pts="10" id="ach-229675" data-ach="ach-229675"><h4>Wasp Killer V <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Destroy all wasps from Level 5.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l5-sweep">Level 5 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229675" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="wasps" data-pts="10" id="ach-229676" data-ach="ach-229676"><h4>Wasp Killer VI <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Destroy all wasps from Level 6.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l6-sweep">Level 6 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229676" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="wasps" data-pts="10" id="ach-229677" data-ach="ach-229677"><h4>Wasp Killer VII <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Destroy all wasps from Level 7.</p><p>20 wasp cameras, listed area by area in the sweep. <a href="#l7-sweep">Level 7 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229677" rel="noopener">RA page &#8599;</a></p></div>
 <h2 data-cat="gags">Gags</h2>
-<div class="tro" data-cat="gags" data-pts="10"><h4>Homer Loves Flanders <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Find all gags from Level 1.</p><p>Walk up to each gag and press the action button. <a href="#l1-sweep">Level 1 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229678" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="gags" data-pts="10"><h4>Bart on the Road <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Find all gags from Level 2.</p><p>Walk up to each gag and press the action button. <a href="#l2-sweep">Level 2 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229679" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="gags" data-pts="10"><h4>Three Men and a Comic Book <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Find all gags from Level 3.</p><p>Walk up to each gag and press the action button. <a href="#l3-sweep">Level 3 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229680" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="gags" data-pts="10"><h4>The Old Man and the Key <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Find all gags from Level 4.</p><p>Walk up to each gag and press the action button. <a href="#l4-sweep">Level 4 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229681" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="gags" data-pts="10"><h4>Flaming Moe&#x27;s <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Find all gags from Level 5.</p><p>Walk up to each gag and press the action button. <a href="#l5-sweep">Level 5 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229682" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="gags" data-pts="10"><h4>Krusty Gets Busted <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Find all gags from Level 6.</p><p>Walk up to each gag and press the action button. <a href="#l6-sweep">Level 6 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229683" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="gags" data-pts="10"><h4>Treehouse of Horror <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Find all gags from Level 7.</p><p>Walk up to each gag and press the action button. <a href="#l7-sweep">Level 7 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229684" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="gags" data-pts="10" id="ach-229678" data-ach="ach-229678"><h4>Homer Loves Flanders <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Find all gags from Level 1.</p><p>Walk up to each gag and press the action button. <a href="#l1-sweep">Level 1 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229678" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="gags" data-pts="10" id="ach-229679" data-ach="ach-229679"><h4>Bart on the Road <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Find all gags from Level 2.</p><p>Walk up to each gag and press the action button. <a href="#l2-sweep">Level 2 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229679" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="gags" data-pts="10" id="ach-229680" data-ach="ach-229680"><h4>Three Men and a Comic Book <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Find all gags from Level 3.</p><p>Walk up to each gag and press the action button. <a href="#l3-sweep">Level 3 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229680" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="gags" data-pts="10" id="ach-229681" data-ach="ach-229681"><h4>The Old Man and the Key <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Find all gags from Level 4.</p><p>Walk up to each gag and press the action button. <a href="#l4-sweep">Level 4 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229681" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="gags" data-pts="10" id="ach-229682" data-ach="ach-229682"><h4>Flaming Moe&#x27;s <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Find all gags from Level 5.</p><p>Walk up to each gag and press the action button. <a href="#l5-sweep">Level 5 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229682" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="gags" data-pts="10" id="ach-229683" data-ach="ach-229683"><h4>Krusty Gets Busted <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Find all gags from Level 6.</p><p>Walk up to each gag and press the action button. <a href="#l6-sweep">Level 6 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229683" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="gags" data-pts="10" id="ach-229684" data-ach="ach-229684"><h4>Treehouse of Horror <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Find all gags from Level 7.</p><p>Walk up to each gag and press the action button. <a href="#l7-sweep">Level 7 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229684" rel="noopener">RA page &#8599;</a></p></div>
 <h2 data-cat="cards">Collector cards</h2>
-<div class="tro" data-cat="cards" data-pts="10"><h4>Mr. Sparkle Box <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Collect all cards from Level 1.</p><p>Seven collector cards. <a href="#l1-sweep">Level 1 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229685" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="cards" data-pts="10"><h4>Head of Jebediah <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Collect all cards from Level 2.</p><p>Seven collector cards. <a href="#l2-sweep">Level 2 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229686" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="cards" data-pts="10"><h4>Soy Pop <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Collect all cards from Level 3.</p><p>Seven collector cards. <a href="#l3-sweep">Level 3 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229687" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="cards" data-pts="10"><h4>Boudoir Album <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Collect all cards from Level 4.</p><p>Seven collector cards. <a href="#l4-sweep">Level 4 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229688" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="cards" data-pts="10"><h4>Ganesh Costume <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Collect all cards from Level 5.</p><p>Seven collector cards. <a href="#l5-sweep">Level 5 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229689" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="cards" data-pts="10"><h4>Radioactive Man #1 <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Collect all cards from Level 6.</p><p>Seven collector cards. <a href="#l6-sweep">Level 6 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229690" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="cards" data-pts="10"><h4>Soul Donut <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Collect all cards from Level 7.</p><p>Seven collector cards. <a href="#l7-sweep">Level 7 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229691" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="cards" data-pts="10" id="ach-229685" data-ach="ach-229685"><h4>Mr. Sparkle Box <span class="pts">10 pts</span></h4><p class="desc">Level 1 &middot; Collect all cards from Level 1.</p><p>Seven collector cards. <a href="#l1-sweep">Level 1 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229685" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="cards" data-pts="10" id="ach-229686" data-ach="ach-229686"><h4>Head of Jebediah <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Collect all cards from Level 2.</p><p>Seven collector cards. <a href="#l2-sweep">Level 2 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229686" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="cards" data-pts="10" id="ach-229687" data-ach="ach-229687"><h4>Soy Pop <span class="pts">10 pts</span></h4><p class="desc">Level 3 &middot; Collect all cards from Level 3.</p><p>Seven collector cards. <a href="#l3-sweep">Level 3 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229687" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="cards" data-pts="10" id="ach-229688" data-ach="ach-229688"><h4>Boudoir Album <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Collect all cards from Level 4.</p><p>Seven collector cards. <a href="#l4-sweep">Level 4 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229688" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="cards" data-pts="10" id="ach-229689" data-ach="ach-229689"><h4>Ganesh Costume <span class="pts">10 pts</span></h4><p class="desc">Level 5 &middot; Collect all cards from Level 5.</p><p>Seven collector cards. <a href="#l5-sweep">Level 5 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229689" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="cards" data-pts="10" id="ach-229690" data-ach="ach-229690"><h4>Radioactive Man #1 <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Collect all cards from Level 6.</p><p>Seven collector cards. <a href="#l6-sweep">Level 6 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229690" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="cards" data-pts="10" id="ach-229691" data-ach="ach-229691"><h4>Soul Donut <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Collect all cards from Level 7.</p><p>Seven collector cards. <a href="#l7-sweep">Level 7 sweep</a> <a class="small" href="https://retroachievements.org/achievement/229691" rel="noopener">RA page &#8599;</a></p></div>
 <h2 data-cat="races">Races</h2>
-<div class="tro" data-cat="races" data-pts="10"><h4>Wager Racing <span class="pts">10 pts</span></h4><p class="desc">Beat the time of all Wager races.</p><p>Beat Louie's target time in all seven wager races, one per level. Pops after the seventh. Each level page has its wager entry.</p></div>
-<div class="tro" data-cat="races" data-pts="3"><h4>Daytime Suburb Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 1 &middot; Win a race on Level 1 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 1's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229692" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="races" data-pts="3"><h4>Daytime Downtown Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 2 &middot; Win a race on Level 2 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 2's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229693" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="races" data-pts="3"><h4>Daytime Squidport Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 3 &middot; Win a race on Level 3 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 3's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229694" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="races" data-pts="3"><h4>Night Suburb Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 4 &middot; Win a race on Level 4 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 4's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229695" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="races" data-pts="3"><h4>Night Downtown Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 5 &middot; Win a race on Level 5 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 5's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229696" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="races" data-pts="3"><h4>Night Squidport Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 6 &middot; Win a race on Level 6 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 6's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229697" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="races" data-pts="3"><h4>Halloween Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 7 &middot; Win a race on Level 7 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 7's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229698" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="races" data-pts="10" id="ach-229708" data-ach="ach-229708"><h4>Wager Racing <span class="pts">10 pts</span></h4><p class="desc">Beat the time of all Wager races.</p><p>Beat Louie's target time in all seven wager races, one per level. Pops after the seventh. Each level page has its wager entry.</p></div>
+<div class="tro" data-cat="races" data-pts="3" id="ach-229692" data-ach="ach-229692"><h4>Daytime Suburb Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 1 &middot; Win a race on Level 1 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 1's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229692" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="races" data-pts="3" id="ach-229693" data-ach="ach-229693"><h4>Daytime Downtown Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 2 &middot; Win a race on Level 2 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 2's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229693" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="races" data-pts="3" id="ach-229694" data-ach="ach-229694"><h4>Daytime Squidport Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 3 &middot; Win a race on Level 3 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 3's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229694" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="races" data-pts="3" id="ach-229695" data-ach="ach-229695"><h4>Night Suburb Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 4 &middot; Win a race on Level 4 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 4's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229695" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="races" data-pts="3" id="ach-229696" data-ach="ach-229696"><h4>Night Downtown Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 5 &middot; Win a race on Level 5 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 5's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229696" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="races" data-pts="3" id="ach-229697" data-ach="ach-229697"><h4>Night Squidport Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 6 &middot; Win a race on Level 6 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 6's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229697" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="races" data-pts="3" id="ach-229698" data-ach="ach-229698"><h4>Halloween Super Sprint <span class="pts">3 pts</span></h4><p class="desc">Level 7 &middot; Win a race on Level 7 in Bonus Game (3 laps).</p><p>Main menu &rarr; Bonus Game, on the track that Level 7's seven cards unlock. <a href="#bonusgame">How to win</a> <a class="small" href="https://retroachievements.org/achievement/229698" rel="noopener">RA page &#8599;</a></p></div>
 <h2 data-cat="challenge">Mission challenges</h2>
-<div class="tro" data-cat="challenge" data-pts="5"><h4>1970 Blue Flame <span class="pts">5 pts</span></h4><p class="desc">Level 1 &middot; Finish The Fat and the Furious using only the Speed Rocket.</p><p><a href="#l1-m7">Where and how</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="10"><h4>Marge vs. the Monorail <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Finish Cell-Outs using only the Monorail Car.</p><p><a href="#l2-m7">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229710" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="25"><h4>Fire Truck Challenge <span class="pts">25 pts</span></h4><p class="desc">Level 3 &middot; Finish Fishy Deals using only the Fire Truck.</p><p><a href="#l3-m6">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229716" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="5"><h4>Knightboat: The Crime Solving Boat <span class="pts">5 pts</span></h4><p class="desc">Level 3 &middot; Finish The Old Pirate and the Sea using only the Knight Boat.</p><p><a href="#l3-m7">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229711" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="10"><h4>Donut Challenge <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Finish For A Few Donuts More using only the Donut Truck.</p><p><a href="#l4-m1">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229717" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="10"><h4>Quad Bike <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Finish Return of the Nearly-Dead using only the ATV.</p><p><a href="#l4-m4">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229712" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="10"><h4>Duff Challenge <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Finish From Outer Space using only the Duff Truck.</p><p><a href="#l4-m7">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229718" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="5"><h4>Monster Truck <span class="pts">5 pts</span></h4><p class="desc">Level 5 &middot; Finish ...and Baby Makes 8 using only the Obliteratatron Big Wheel Truck.</p><p><a href="#l5-m2">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229713" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="10"><h4>Unfunny Pink Car <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Finish Getting Down with the Clown using only the Planet Hype 50&#x27;s Car.</p><p><a href="#l6-m2">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229714" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="10"><h4>Cola Challenge <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Finish Duff For Me, Duff For You using only the Cola Truck.</p><p><a href="#l6-m4">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229719" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="10"><h4>Plow King Challenge <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Finish Full Metal Jackass using only the Plow King.</p><p><a href="#l6-m5">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229720" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="10"><h4>Armored Challenge <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Finish Rigor Motors using only the Armored Truck.</p><p><a href="#l7-m1">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229721" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="10"><h4>Radio-Controlled <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Finish There&#x27;s Something About Monty using only the R/C Buggy.</p><p><a href="#l7-m4">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229715" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="challenge" data-pts="10"><h4>I Can&#x27;t See Anything <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Finish Alien &quot;Auto&quot;topsy Part III with the drunk driving cheat enabled.</p><p><a href="#cheatach">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229723" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="5" id="ach-229709" data-ach="ach-229709"><h4>1970 Blue Flame <span class="pts">5 pts</span></h4><p class="desc">Level 1 &middot; Finish The Fat and the Furious using only the Speed Rocket.</p><p><a href="#l1-m7">Where and how</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="10" id="ach-229710" data-ach="ach-229710"><h4>Marge vs. the Monorail <span class="pts">10 pts</span></h4><p class="desc">Level 2 &middot; Finish Cell-Outs using only the Monorail Car.</p><p><a href="#l2-m7">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229710" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="25" id="ach-229716" data-ach="ach-229716"><h4>Fire Truck Challenge <span class="pts">25 pts</span></h4><p class="desc">Level 3 &middot; Finish Fishy Deals using only the Fire Truck.</p><p><a href="#l3-m6">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229716" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="5" id="ach-229711" data-ach="ach-229711"><h4>Knightboat: The Crime Solving Boat <span class="pts">5 pts</span></h4><p class="desc">Level 3 &middot; Finish The Old Pirate and the Sea using only the Knight Boat.</p><p><a href="#l3-m7">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229711" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="10" id="ach-229717" data-ach="ach-229717"><h4>Donut Challenge <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Finish For A Few Donuts More using only the Donut Truck.</p><p><a href="#l4-m1">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229717" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="10" id="ach-229712" data-ach="ach-229712"><h4>Quad Bike <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Finish Return of the Nearly-Dead using only the ATV.</p><p><a href="#l4-m4">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229712" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="10" id="ach-229718" data-ach="ach-229718"><h4>Duff Challenge <span class="pts">10 pts</span></h4><p class="desc">Level 4 &middot; Finish From Outer Space using only the Duff Truck.</p><p><a href="#l4-m7">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229718" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="5" id="ach-229713" data-ach="ach-229713"><h4>Monster Truck <span class="pts">5 pts</span></h4><p class="desc">Level 5 &middot; Finish ...and Baby Makes 8 using only the Obliteratatron Big Wheel Truck.</p><p><a href="#l5-m2">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229713" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="10" id="ach-229714" data-ach="ach-229714"><h4>Unfunny Pink Car <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Finish Getting Down with the Clown using only the Planet Hype 50&#x27;s Car.</p><p><a href="#l6-m2">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229714" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="10" id="ach-229719" data-ach="ach-229719"><h4>Cola Challenge <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Finish Duff For Me, Duff For You using only the Cola Truck.</p><p><a href="#l6-m4">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229719" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="10" id="ach-229720" data-ach="ach-229720"><h4>Plow King Challenge <span class="pts">10 pts</span></h4><p class="desc">Level 6 &middot; Finish Full Metal Jackass using only the Plow King.</p><p><a href="#l6-m5">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229720" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="10" id="ach-229721" data-ach="ach-229721"><h4>Armored Challenge <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Finish Rigor Motors using only the Armored Truck.</p><p><a href="#l7-m1">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229721" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="10" id="ach-229715" data-ach="ach-229715"><h4>Radio-Controlled <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Finish There&#x27;s Something About Monty using only the R/C Buggy.</p><p><a href="#l7-m4">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229715" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="challenge" data-pts="10" id="ach-229723" data-ach="ach-229723"><h4>I Can&#x27;t See Anything <span class="pts">10 pts</span></h4><p class="desc">Level 7 &middot; Finish Alien &quot;Auto&quot;topsy Part III with the drunk driving cheat enabled.</p><p><a href="#cheatach">Where and how</a> <a class="small" href="https://retroachievements.org/achievement/229723" rel="noopener">RA page &#8599;</a></p></div>
 <h2 data-cat="misc">Odds and ends</h2>
-<div class="tro" data-cat="misc" data-pts="5"><h4>500-Yard Gash <span class="pts">5 pts</span></h4><p class="desc">Unlock the bonus movie.</p><p>Collect all 49 cards, then use the Itchy &amp; Scratchy movie ticket inside the Android's Dungeon in Level 3. <a href="#movie">Details</a> <a class="small" href="https://retroachievements.org/achievement/229722" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="misc" data-pts="2"><h4>Car Surfing <span class="pts">2 pts</span></h4><p class="desc">Level 1 &middot; Stay surfing on a vehicle for at least 5 seconds.</p><p>Stand on the roof of a moving traffic car for 5 seconds. <a href="#l1-surf">Level 1</a> <a class="small" href="https://retroachievements.org/achievement/229699" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="misc" data-pts="3"><h4>Matt Groening Gaming <span class="pts">3 pts</span></h4><p class="desc">Level 1 &middot; Kick Marge all the way to the Kwik-E-Mart during Level 1.</p><p><a href="#l1-marge">Level 1</a> <a class="small" href="https://retroachievements.org/achievement/229700" rel="noopener">RA page &#8599;</a></p></div>
-<div class="tro" data-cat="misc" data-pts="2"><h4>The Simp <span class="pts">2 pts</span></h4><p class="desc">Level 3 &middot; Push Milhouse off the cliff at the end of Clueless.</p><p><a href="#l3-m2">Level 3, mission 2</a> <a class="small" href="https://retroachievements.org/achievement/229701" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="misc" data-pts="5" id="ach-229722" data-ach="ach-229722"><h4>500-Yard Gash <span class="pts">5 pts</span></h4><p class="desc">Unlock the bonus movie.</p><p>Collect all 49 cards, then use the Itchy &amp; Scratchy movie ticket inside the Android's Dungeon in Level 3. <a href="#movie">Details</a> <a class="small" href="https://retroachievements.org/achievement/229722" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="misc" data-pts="2" id="ach-229699" data-ach="ach-229699"><h4>Car Surfing <span class="pts">2 pts</span></h4><p class="desc">Level 1 &middot; Stay surfing on a vehicle for at least 5 seconds.</p><p>Stand on the roof of a moving traffic car for 5 seconds. <a href="#l1-surf">Level 1</a> <a class="small" href="https://retroachievements.org/achievement/229699" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="misc" data-pts="3" id="ach-229700" data-ach="ach-229700"><h4>Matt Groening Gaming <span class="pts">3 pts</span></h4><p class="desc">Level 1 &middot; Kick Marge all the way to the Kwik-E-Mart during Level 1.</p><p><a href="#l1-marge">Level 1</a> <a class="small" href="https://retroachievements.org/achievement/229700" rel="noopener">RA page &#8599;</a></p></div>
+<div class="tro" data-cat="misc" data-pts="2" id="ach-229701" data-ach="ach-229701"><h4>The Simp <span class="pts">2 pts</span></h4><p class="desc">Level 3 &middot; Push Milhouse off the cliff at the end of Clueless.</p><p><a href="#l3-m2">Level 3, mission 2</a> <a class="small" href="https://retroachievements.org/achievement/229701" rel="noopener">RA page &#8599;</a></p></div>
 </div>
 <p class="src">Points are taken straight from the <a href="https://retroachievements.org/game/19010" rel="noopener">set page &#8599;</a> and each achievement's own page. The set page only shows 20 achievements as text, so the full list was put together from the individual pages and checked against the total of 69 achievements and 620 points.</p>
 <p class="pn"><a href="#cleanup">&larr; Cleanup</a><a href="#collectibles">Collectibles &rarr;</a></p></section>
